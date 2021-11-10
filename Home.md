@@ -2,7 +2,7 @@
 
 Here are the key documents:
 
-[Basic User Guide](https://github.com/artilectnz/documentation/blob/main/Pukeko%20Platform%20User%20Guide%20-%20Version%201_%20100921%20(1).docx)
+Basic User Guide
 
 Coach Admin Guide
 - Setting up users
