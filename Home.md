@@ -10,7 +10,7 @@ Coach Admin Guide
 Basic questionnaires/PROMs
 [- Setting up PROMs and Surveys]((https://github.com/artilectnz/documentation/blob/main/Building%2Ba%2Btemplate%2B(survey).doc)
 
-Program Management Guide
+[Program Management Guide](https://github.com/artilectnz/documentation/wiki/Programme-Management-Guide)
 - Template basics
 - Action plans
 - Contentful
