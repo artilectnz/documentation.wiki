@@ -2,7 +2,7 @@
 
 Here are the key documents:
 
-[Basic User Guide](https://github.com/artilectnz/documentation/wiki/User-Guide)
+[User Guide](https://github.com/artilectnz/documentation/wiki/User-Guide)
 
 Coach Admin Guide
 - Setting up coaches 
