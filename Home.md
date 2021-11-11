@@ -10,8 +10,8 @@ Coach Admin Guide
 [Templates & Programmes](https://github.com/artilectnz/documentation/wiki/Templates-&-Programmes)
 - [Building a Template](https://github.com/artilectnz/documentation/wiki/Templates-&-Programmes#building-a-template)
 - [Action Plan Templates](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates)
-- Contentful
- * [Contentful Cheat Sheet](https://github.com/artilectnz/documentation/wiki/Contentful-'Cheat-Sheet')
+- Using Contentful
+- [Contentful Cheat Sheet](https://github.com/artilectnz/documentation/wiki/Contentful-'Cheat-Sheet')
 - Setting up a Programme Spreadsheet and linking back to templates
 
 Setting up tags 
