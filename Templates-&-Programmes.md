@@ -1,4 +1,4 @@
-# Programme Management Guide 
+# Templates & Programme Management Guide 
 
 ### Overview 
 This guide has been created to include all the requirements to build a programme. This guide will cover how to build templates, set up action plans, produce rich content in contentful (including imagery, video and audio), create a spreadsheet (programme), integrate templates and action plans into a spreadsheet (programme) as well as how to upload and update a programme. 
