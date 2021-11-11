@@ -82,7 +82,7 @@ There are 3 major parts to integrating Contentful into survey templates:
 
 **Creating a Contentful entry**
 
-# Create content
+**Create content**
 
 To create rich contents that can be rendered in the mobile app, we need to create a Content Entry with the `Rich content` Content Model.
 
