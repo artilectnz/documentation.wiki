@@ -102,3 +102,5 @@ You can link only one Contentful entry to either `Content` or `Question + Conten
 7. Example of the “content-first” configuration.
 8. By default, the question response options will always be rendered as the last element. This behaviour cannot be overridden at the time of writing. 
 
+You can find a 'cheat sheet' including Contentful content requirements [here](https://github.com/artilectnz/documentation/wiki/Contentful-'Cheat-Sheet') 
+
