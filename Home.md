@@ -11,7 +11,7 @@ Coach Admin Guide
 - [Building a Template](https://github.com/artilectnz/documentation/wiki/Programme-Management-Guide#building-a-template)
 - Action plans
 - Contentful
-- Setting up a spreadsheet and linking back to templates
+- Setting up a Programme Spreadsheet and linking back to templates
 
 Setting up tags 
 - Global tags 
