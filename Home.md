@@ -5,7 +5,7 @@ Here are the key documents:
 [User Guide](https://github.com/artilectnz/documentation/wiki/User-Guide)
 
 Coach Admin Guide
-- Setting up coaches 
+- [Setting up coaches](https://github.com/artilectnz/documentation/wiki/Setting-up-a-new-Coach) 
 
 [Templates & Programmes](https://github.com/artilectnz/documentation/wiki/Templates-&-Programmes)
 - [Building a Template](https://github.com/artilectnz/documentation/wiki/Templates-&-Programmes#building-a-template)
