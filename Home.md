@@ -9,7 +9,7 @@ Coach Admin Guide
 
 [Templates & Programmes](https://github.com/artilectnz/documentation/wiki/Programme-Management-Guide)
 - [Building a Template](https://github.com/artilectnz/documentation/wiki/Programme-Management-Guide#building-a-template)
-- Action plans
+- [Action Plan Templates](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates)
 - Contentful
 - Setting up a Programme Spreadsheet and linking back to templates
 
