@@ -69,10 +69,36 @@ This is an example of what an expanded question looks like
 
 Note: to minimise content you just need to uncheck `Expand all`.
 
- 
-
 You can also preview individual pages by individually clicking on the `Double arrows` in the right hand corner of each page.
 
+### Producing rich content in Contentful
+
+There are 3 major parts to integrating Contentful into survey templates:
+
+1. Create entries on Contentful.
+2. Create survey templates.
+3. Link Contentful entries to survey pages.
 
 
+**Create a Contentful entry**
+
+For guide on how to create contents on Contentful, read[ here](https://artilect.atlassian.net/wiki/spaces/PUK/pages/779583489).
+
+**Create a survey template**
+
+1. On the Portal, go to the `Templates` tab, click `Add template`, and select `Survey`.
+2. Draft the survey accordingly.
+
+**Link Contentful entry to a survey page**
+
+You can link only one Contentful entry to either `Content` or `Question + Content` pages.
+
+1. Before linking, you will need the Contentful ID of the entry you want to link. In Contentful, note the URL of the entry. For example:
+2. `1https://app.contentful.com/spaces/88m42iqrrdet/entries/1dTWoN6oO25ST2ENHnvykY`
+3. The Contentful ID is the string after `/entries/`. In the example above, it’s `1dTWoN6oO25ST2ENHnvykY`.
+4. Once you enter a valid Contentful ID, its content, title, and description will be loaded into the survey builder.
+5. If you wish to display only the Contentful entry, select the `Content` option. Otherwise, `Question + Content` will display both the question and the Contentful entry.
+6. By default, the Contentful entry will be rendered below the question (if `Question + Content` option is selected). You can override this behaviour by changing the Display position.
+7. Example of the “content-first” configuration.
+8. By default, the question response options will always be rendered as the last element. This behaviour cannot be overridden at the time of writing. 
 
