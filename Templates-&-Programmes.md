@@ -230,13 +230,12 @@ To import Contentful media files into the content template:
 4![Health Flatline ](//images.ctfassets.net/88m42iqrrdet/1S8Q9K84X1dUyKBPvJVFta/32bab50b134674879f70be97087e2eb5/Health__Flatline__1_.png)
 
 ```
-
-3. 
-4. Grab the Contentful media URL.
-5. `1//images.ctfassets.net/88m42iqrrdet/1S8Q9K84X1dUyKBPvJVFta/32bab50b134674879f70be97087e2eb5/Health__Flatline__1_.png`
-6. Add `https:` to the Contentful media URL.
-7. `1https://images.ctfassets.net/88m42iqrrdet/1S8Q9K84X1dUyKBPvJVFta/32bab50b134674879f70be97087e2eb5/Health__Flatline__1_.png`
-8. You can now use the URL in step 4 as the `src` field of our custom tags.
+ 
+3. Grab the Contentful media URL.
+4. `1//images.ctfassets.net/88m42iqrrdet/1S8Q9K84X1dUyKBPvJVFta/32bab50b134674879f70be97087e2eb5/Health__Flatline__1_.png`
+5. Add `https:` to the Contentful media URL.
+6. `1https://images.ctfassets.net/88m42iqrrdet/1S8Q9K84X1dUyKBPvJVFta/32bab50b134674879f70be97087e2eb5/Health__Flatline__1_.png`
+7. You can now use the URL in step 4 as the `src` field of our custom tags.
 
 You can find a 'cheat sheet' including Contentful content requirements [here](https://github.com/artilectnz/documentation/wiki/Contentful-'Cheat-Sheet')
 
