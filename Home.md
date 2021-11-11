@@ -7,8 +7,8 @@ Here are the key documents:
 Coach Admin Guide
 - Setting up coaches 
 
-[Templates & Programmes](https://github.com/artilectnz/documentation/wiki/Programme-Management-Guide)
-- [Building a Template](https://github.com/artilectnz/documentation/wiki/Programme-Management-Guide#building-a-template)
+[Templates & Programmes](https://github.com/artilectnz/documentation/wiki/Templates-&-Programmes)
+- [Building a Template](https://github.com/artilectnz/documentation/wiki/Templates-&-Programmes#building-a-template)
 - [Action Plan Templates](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates)
 - Contentful
 - Setting up a Programme Spreadsheet and linking back to templates
