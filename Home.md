@@ -11,7 +11,7 @@ Basic questionnaires/PROMs
 [- Setting up PROMs and Surveys]((https://github.com/artilectnz/documentation/blob/main/Building%2Ba%2Btemplate%2B(survey).doc)
 
 [Program Management Guide](https://github.com/artilectnz/documentation/wiki/Programme-Management-Guide)
-- Template basics
+- [Building a Template](https://github.com/artilectnz/documentation/wiki/Programme-Management-Guide#building-a-template)
 - Action plans
 - Contentful
 - Setting up a spreadsheet and linking back to templates
