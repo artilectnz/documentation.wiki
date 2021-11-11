@@ -20,12 +20,11 @@ Setting up tags
 - Global tags 
 - Tags 
 
-Additional (not sure if needed - for white labelled i.e. ingeneous) 
+Managing Multi-Tenancy 
 - Setting up organisations 
 - Setting up modules 
 - Programme Prescription 
 
 
-[For setting up questionnaires](https://github.com/artilectnz/documentation/blob/main/Building%2Ba%2Btemplate%2B(survey).doc)
 
 
