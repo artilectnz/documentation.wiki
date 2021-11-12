@@ -1,7 +1,7 @@
 
-**Creating a Contentful entry**
+# **Creating a Contentful entry**
 
-**Create content**
+### **Create content**
 
 To create rich contents that can be rendered in the mobile app, we need to create a Content Entry with the `Rich content` Content Model.
 
@@ -24,7 +24,7 @@ Contentful provides a convenient Markdown cheatsheet for your reference.
 In addition to the Markdown syntax, we support additional tags that are designed to render multimedia content on the mobile app.
 
 
-**Image**
+### **Image**
 
 The `img` tag renders the given image with an optional caption.
 
@@ -47,7 +47,7 @@ The `img` tag renders the given image with an optional caption.
 
 `label` _(Optional)_ The caption of the image. This will be rendered below the image.
 
-**Audio**
+### **Audio**
 
 The `audio` tags renders a card that contains the audio player with an optional caption on the top-center of the card.
 
@@ -69,7 +69,7 @@ The `audio` tags renders a card that contains the audio player with an optional 
 
 `label` _(Optional)_ The caption of the audio asset. This will be rendered in the top-center of the card.
 
-**Video**
+### **Video**
 
 The `video` tag renders a card that contains a video player with an optional caption below the video.
 
@@ -163,7 +163,7 @@ You can find a 'cheat sheet' including our Contentful custom tags [here](https:/
 1. On the Portal, go to the `Templates` tab, click `Add template`, and select `Survey`.
 2. Draft the survey accordingly.
 
-**Link Contentful entry to a survey page**
+### **Link Contentful entry to a survey page**
 
 You can link only one Contentful entry to either `Content` or `Question + Content` pages.
 
