@@ -71,11 +71,4 @@ Note: to minimise content you just need to uncheck `Expand all`.
 
 You can also preview individual pages by individually clicking on the `Double arrows` in the right hand corner of each page.
 
-### Producing rich content in Contentful
-
-There are 3 major parts to integrating Contentful into survey templates:
-
-1. Create entries on Contentful.
-2. Create survey templates.
-3. Link Contentful entries to survey pages.
 
