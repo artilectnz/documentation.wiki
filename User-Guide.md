@@ -19,6 +19,7 @@ Owner: Megan Franklin
 
 ## Administration
 
+### Logging in & Out
 
 <table>
   <tr>
