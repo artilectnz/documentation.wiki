@@ -190,7 +190,7 @@ Click on <strong>‘Coaches’ </strong>at the top of your screen
 
 
 
-## Patients
+## Participants
 
 
 <table>
@@ -199,7 +199,7 @@ Click on <strong>‘Coaches’ </strong>at the top of your screen
 <ol>
 
 <li>
-Setting up a new patient
+Setting up a new participant
 </li>
 </ol>
    </td>
@@ -219,7 +219,7 @@ Setting up a new patient
 <li>
 Click on <strong>‘Setup new patient’ </strong>in the top right hand corner of your screen
 
-<li>Enter patient’s details: 
+<li>Enter participants’s details: 
 <ol>
  
 <li>Name
@@ -263,7 +263,7 @@ Click on <strong>‘Setup new patient’ </strong>in the top right hand corner o
 <ol>
 
 <li>
-Updating patient details
+Updating participant details
 </li>
 </ol>
    </td>
@@ -281,9 +281,9 @@ Updating patient details
 <ol>
 
 <li>
-Click on <strong>‘Patients’ </strong>at the top of your screen 
+Click on <strong>‘Participant’ </strong>at the top of your screen 
 
-<li>Search for the <strong>‘Patient</strong>’ you wish to edit
+<li>Search for the <strong>‘Participant</strong>’ you wish to edit
 
 <li>Click on <strong>‘Manage’ </strong>and update their details accordinglyOR
 <ol>
