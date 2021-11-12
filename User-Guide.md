@@ -301,6 +301,10 @@ Click on<strong> ‘Actions’ </strong>next to the patient’s name on your Das
 </ol>
    </td>
   </tr>
+</table>
+
+### Prescribing a programme
+<table>
   <tr>
    <td colspan="2" >
 <ol>
@@ -384,6 +388,10 @@ Search for your patient using the search box
 </ol>
    </td>
   </tr>
+</table>
+
+### Chatting to a patient
+<table>
   <tr>
    <td>
 <ol>
