@@ -4,8 +4,6 @@ The function of a coach enables multiple people to manage and monitor patients/c
 
 **How to set up a new coach** 
 
-![](https://github.com/artilectnz/documentation/blob/main/Cockpit.JPG)
-
 The process of setting up a new coach is simple: 
 1. Log in to the portal 
 2. On the top right of your dashboard screen you will see the button "Setup new coach". Click on this. 
