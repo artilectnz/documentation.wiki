@@ -1,14 +1,12 @@
-# Templates, Surveys & Programme Management Guide 
+# Building a template 
 
-### Overview 
-This guide has been created to include all the requirements to build a programme. This guide will cover how to build templates, set up action plans, produce rich content in contentful (including imagery, video and audio), create a spreadsheet (programme), integrate templates and action plans into a spreadsheet (programme) as well as how to upload and update a programme. 
-
-### Building a template 
+### Purpose 
 
 Templates are used to deliver content outside of an inbox message to a user. This content is delivered within the app but within its own screen. Each template could be one - or several - pages long. Templates can deliver questionnaires (with multiple methods of response including numerically, as text and through categorisation) or rich content from contentful (including images, video and audio). Templates make content "beautiful" away from chat. 
 
-The delivery of content is demonstrated through the images below.
+The delivery of content is demonstrated below:
 
+![Content Delivery](https://github.com/artilectnz/documentation/blob/main/Content%20Delivery.png)
 
 Here you can see how both rich text (inclusive of bolding) and a question can be delivered through a template. This is the user experience. Templates are built to optimise the user experience.
 
@@ -16,59 +14,132 @@ All templates appear to a user through both chat and on their 'Home' screen.
 
 **How can you build a template?** 
 
-1. On the portal go to the `Templates` tab, click `Add template`, and select `Survey`
+<table>
+  <tr>
+   <td>
 
-2. Fill in the `Title` and `Button label` blanks
+![](https://github.com/artilectnz/documentation/blob/main/Create%20a%20survey.png)
 
-3. Click the `+` button next to ‘Pages’ to create a question and use the downward arrow to `Choose between question, content or question + content`.
+   </td>
+   <td>On the portal go to the <code>Templates</code> tab, click <code>Add template</code>, and select <code>Survey</code>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Fill in the <code>Title</code> and <code>Button label</code> blanks
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Click the <code>+</code> button next to ‘Pages’ to create a question and use the downward arrow to <code>Choose between question, content or question + content</code>.
+<ul>
 
-* `Question`: This is used when you want to ask a question
-* `Content`: This is used when you want to insert a form of content uploaded from contentful. This is used for rich text, audio, video, image, pdf. etc.
-* `Question + content`: This is used if you want to deliver both content and ask a question - either before or after the content - i.e. if you wanted to show a video and pose a question on the same page.
+<li><code>Question</code>: This is used when you want to ask a question
 
+<li><code>Content</code>: This is used when you want to insert a form of content uploaded from contentful. This is used for rich text, audio, video, image, pdf. etc.
+
+<li><code>Question + content</code>: This is used if you want to deliver both content and ask a question - either before or after the content - i.e. if you wanted to show a video and pose a question on the same page.
+
+<p>
 Note: each page is a different screen but you can have as many “pages” per template as you want. To add another page you just click the '+' button again.
-
-4. Once you have added all pages click `Create` to save the template
-
+</li>
+</ul>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Once you have added all pages click <code>Create</code> to save the template
+<p>
 Note: keep each template to a single (or part of) a topic. Each template should only contain the amount of content that you want to be delivered/accessible at a single point in time.
-
-5. Once you have created your template you will be able to access it under the `Templates` tab.
-
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Once you have created your template you will be able to access it under the <code>Templates</code> tab.
+<p>
 All templates you create will be found under this tab. You will have access to the full list of these (in alphabetical order).
+   </td>
+  </tr>
+</table>
 
-**Adding more templates**
 
-To add more templates you just need to repeat the steps above.
+**Adding more tables **
 
-**Using templates**
 
-Templates are used to store all content and are formatted in a spreadsheet to deliver programs and interventions. To learn how to load templates into a specific program see the “Building a Program” document.
+<table>
+  <tr>
+   <td>
+   </td>
+   <td>To add more templates you just need to repeat the steps above.
+   </td>
+  </tr>
+</table>
 
-**Viewing templates**
 
-When you view a template you can see contents in a collapsed view or expand to see a preview.
+**Using templates **
 
-**Collapsed view**
 
+<table>
+  <tr>
+   <td>
+   </td>
+   <td>Templates are used to store all content and are formatted in a spreadsheet to deliver programs and interventions. To learn how to load templates into a specific program see the “Building a Program” document.
+   </td>
+  </tr>
+</table>
+
+
+**Viewing Templates **
+
+
+<table>
+  <tr>
+   <td colspan="2" >When you view a template you can see contents in a collapsed view or expand to see a preview.
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Collapsed view</strong>
+<p>
 In the collapsed view you can see
+<ul>
 
-* How many 'pages' are in the template
-* What type of content each page is (i.e. a question indicates the page includes a question whereas a page indicates content)
-* The title or question that sits inside the 'page'
+<li>How many “pages” are in the template
 
-**Expanded view**
+<li>What type of content each page is (i.e. a question indicates the page includes a question whereas a page indicates content)
 
-You can also 'expand' content by clicking `Expand all` in the right corner. By clicking this you will be able to see a preview of what is embedded in each page.
+<li>The title or question that sits inside the “page”
+</li>
+</ul>
+   </td>
+  </tr>
+  <tr>
+   <td>This is an example of what expanded content looks like.
+<p>
+This is an example of what an expanded question looks like. 
+<p>
+Note: to minimise content you just need to uncheck <code>Expand all</code>.
+   </td>
+   <td><strong>Expanded view</strong>
+<p>
+You can also “expand” content by clicking <code>Expand all</code> in the right corner. By clicking this you will be able to see a preview of what is embedded in each page.
+<ul>
 
-* If content has been linked from `Contentful` then you will see a preview of this
-* If there is a question you will be able to see this question.
+<li>If content has been linked from <code>Contentful</code> then you will see a preview of this
 
-This is an example of what expanded content looks like
+<li>If there is a question you will be able to see this question.
 
-This is an example of what an expanded question looks like
-
-Note: to minimise content you just need to uncheck `Expand all`.
-
-You can also preview individual pages by individually clicking on the `Double arrows` in the right hand corner of each page.
+<p>
+You can also preview individual pages by individually clicking on the  <code>Double arrows</code> in the right hand corner of each page.
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
 
 
