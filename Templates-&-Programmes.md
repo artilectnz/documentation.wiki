@@ -67,7 +67,7 @@ All templates you create will be found under this tab. You will have access to t
 </table>
 
 
-**Adding more tables **
+**Adding more tables**
 
 
 <table>
@@ -80,7 +80,7 @@ All templates you create will be found under this tab. You will have access to t
 </table>
 
 
-**Using templates **
+**Using templates**
 
 
 <table>
@@ -93,7 +93,7 @@ All templates you create will be found under this tab. You will have access to t
 </table>
 
 
-**Viewing Templates **
+**Viewing Templates**
 
 
 <table>
