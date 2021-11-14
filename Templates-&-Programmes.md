@@ -4,7 +4,7 @@
 
 Templates are used to deliver content outside of an inbox message to a user. This content is delivered within the app but within its own screen. Each template could be one - or several - pages long. Templates can deliver questionnaires (with multiple methods of response including numerically, as text and through categorisation) or rich content from contentful (including images, video and audio). Templates make content "beautiful" away from chat. 
 
-The delivery of content is demonstrated below:
+**The delivery of content is demonstrated below:**
 
 ![Content Delivery](https://github.com/artilectnz/documentation/blob/main/Content%20Delivery.png)
 
@@ -12,7 +12,7 @@ Here you can see how both rich text (inclusive of bolding) and a question can be
 
 All templates appear to a user through both chat and on their 'Home' screen. 
 
-**How can you build a template?** 
+### **How can you build a template?** 
 
 <table>
   <tr>
@@ -67,7 +67,7 @@ All templates you create will be found under this tab. You will have access to t
 </table>
 
 
-**Adding more tables**
+### **Adding more tables**
 
 
 <table>
@@ -80,7 +80,7 @@ All templates you create will be found under this tab. You will have access to t
 </table>
 
 
-**Using templates**
+### **Using templates**
 
 
 <table>
@@ -93,7 +93,7 @@ All templates you create will be found under this tab. You will have access to t
 </table>
 
 
-**Viewing Templates**
+### **Viewing Templates**
 
 
 <table>
