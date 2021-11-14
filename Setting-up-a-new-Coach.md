@@ -10,7 +10,7 @@ The process of setting up a new coach is simple:
   <tr>
    <td>
 
-
+![Login](https://github.com/artilectnz/documentation/blob/main/Screen%20Shot%202021-11-15%20at%2011.54.38%20AM.png)
 
    </td>
    <td>
