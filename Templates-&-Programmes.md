@@ -26,12 +26,18 @@ All templates appear to a user through both chat and on their 'Home' screen.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/New%20survey%20template.png)
+
    </td>
    <td>Fill in the <code>Title</code> and <code>Button label</code> blanks
    </td>
   </tr>
   <tr>
    <td>
+
+![Creating questions](https://github.com/artilectnz/documentation/blob/main/Template%20survey%20-%203.png)
+
    </td>
    <td>Click the <code>+</code> button next to ‘Pages’ to create a question and use the downward arrow to <code>Choose between question, content or question + content</code>.
 <ul>
@@ -50,6 +56,9 @@ Note: each page is a different screen but you can have as many “pages” per t
   </tr>
   <tr>
    <td>
+
+![Create button](https://github.com/artilectnz/documentation/blob/main/Press%20create.png)
+
    </td>
    <td>Once you have added all pages click <code>Create</code> to save the template
 <p>
@@ -58,6 +67,9 @@ Note: keep each template to a single (or part of) a topic. Each template should 
   </tr>
   <tr>
    <td>
+
+![Template list](https://github.com/artilectnz/documentation/blob/main/Template%20list.png)
+
    </td>
    <td>Once you have created your template you will be able to access it under the <code>Templates</code> tab.
 <p>
@@ -103,6 +115,9 @@ All templates you create will be found under this tab. You will have access to t
   </tr>
   <tr>
    <td>
+
+![Collapsed view](https://github.com/artilectnz/documentation/blob/main/Collapsed%20view.png)
+
    </td>
    <td><strong>Collapsed view</strong>
 <p>
@@ -120,14 +135,24 @@ In the collapsed view you can see
   </tr>
   <tr>
    <td>This is an example of what expanded content looks like.
+
+![Expanded content](https://github.com/artilectnz/documentation/blob/main/Expanded%20content.png)
+
 <p>
 This is an example of what an expanded question looks like. 
+
+![Expanded Question](https://github.com/artilectnz/documentation/blob/main/Expanded%20Question.png)
+
 <p>
 Note: to minimise content you just need to uncheck <code>Expand all</code>.
+
+![Expand all](https://github.com/artilectnz/documentation/blob/main/Expand%20all%20button.png)
+
    </td>
    <td><strong>Expanded view</strong>
 <p>
 You can also “expand” content by clicking <code>Expand all</code> in the right corner. By clicking this you will be able to see a preview of what is embedded in each page.
+
 <ul>
 
 <li>If content has been linked from <code>Contentful</code> then you will see a preview of this
@@ -136,6 +161,9 @@ You can also “expand” content by clicking <code>Expand all</code> in the rig
 
 <p>
 You can also preview individual pages by individually clicking on the  <code>Double arrows</code> in the right hand corner of each page.
+
+![Preview](https://github.com/artilectnz/documentation/blob/main/Preview%20template%20content.png)
+
 </li>
 </ul>
    </td>
