@@ -4,6 +4,9 @@
 <table>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Add%20rich%20content.png)
+
    </td>
    <td>To create rich contents that can be rendered in the mobile app, we need to create a Content Entry with the <code>Rich content</code> Content Model.
    </td>
@@ -22,6 +25,9 @@
   </tr>
   <tr>
    <td>
+
+![Markdown1](https://github.com/artilectnz/documentation/blob/main/Markdown%201.png)
+![Markdown2](https://github.com/artilectnz/documentation/blob/main/Markdown%202.png)
    </td>
    <td><strong>Markdown</strong>
 <p>
@@ -59,6 +65,9 @@ In addition to the Markdown syntax, we support additional tags that are designed
   </tr>
   <tr>
    <td>
+
+![Example](https://github.com/artilectnz/documentation/blob/main/Image%20-%20Contenful.png)
+
    </td>
    <td><strong>Example</strong>
 <p>
@@ -98,6 +107,9 @@ In addition to the Markdown syntax, we support additional tags that are designed
   </tr>
   <tr>
    <td>
+
+![Example](https://github.com/artilectnz/documentation/blob/main/Audio%20example%20-%20Contentful.png)
+
    </td>
    <td><strong>Example</strong>
 <p>
@@ -137,6 +149,9 @@ In addition to the Markdown syntax, we support additional tags that are designed
   </tr>
   <tr>
    <td>
+
+![Example](https://github.com/artilectnz/documentation/blob/main/Video%20example%20-%20contentful.png)
+
    </td>
    <td>Example
 <p>
@@ -176,6 +191,9 @@ In addition to the Markdown syntax, we support additional tags that are designed
   </tr>
   <tr>
    <td>
+
+![Example](https://github.com/artilectnz/documentation/blob/main/PDF%20example%20-%20contentful.png)
+
    </td>
    <td><strong>Example</strong>
 <p>
