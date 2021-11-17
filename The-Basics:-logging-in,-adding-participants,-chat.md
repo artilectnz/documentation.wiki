@@ -68,10 +68,7 @@ Logging in
   <tr>
    <td>
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image2.png" width="" alt="alt_text" title="image_tooltip">
+![Logging out](https://github.com/artilectnz/documentation/blob/main/UG02%20-%20ProfilePage.png)
 
    </td>
    <td><strong>Logging out:</strong>
@@ -125,10 +122,7 @@ Click on the user icon in the top right hand side of your screen
   <tr>
    <td>
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image3.png" width="" alt="alt_text" title="image_tooltip">
+![Set up coach ](https://github.com/artilectnz/documentation/blob/main/UG03%20-%20SettingUpCoach.png)
 
    </td>
    <td>
@@ -156,10 +150,7 @@ Click on the user icon in the top right hand side of your screen
   <tr>
    <td>
 
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image4.png" width="" alt="alt_text" title="image_tooltip">
+![Update details 1](https://github.com/artilectnz/documentation/blob/main/UG04%20-%20UpdateCoachDetails.png)
 
    </td>
    <td rowspan="2" >
@@ -180,10 +171,7 @@ Click on <strong>‘Coaches’ </strong>at the top of your screen
   <tr>
    <td>
 
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image5.png" width="" alt="alt_text" title="image_tooltip">
+![Update coaches 2](https://github.com/artilectnz/documentation/blob/main/UG05%20-%20UpdateCoachDetails2.png)
 
    </td>
   </tr>
@@ -208,10 +196,7 @@ Setting up a new participant
   <tr>
    <td>
 
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image6.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image6.png" width="" alt="alt_text" title="image_tooltip">
+![Update patient](https://github.com/artilectnz/documentation/blob/main/UG06%20-%20SettingupPatient.png)
 
    </td>
    <td>
@@ -246,10 +231,7 @@ Click on <strong>‘Setup new patient’ </strong>in the top right hand corner o
   <tr>
    <td>
 
-<p id="gdcalert7" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image7.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert8">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image7.png" width="" alt="alt_text" title="image_tooltip">
+![Onboarding completion](https://github.com/artilectnz/documentation/blob/main/UG07%20-%20CompleteOnboarding.png)
 
    </td>
    <td><em>A text and/or email will be sent to the patient, instructing them on how to download the Pukeko application. </em>
@@ -272,10 +254,7 @@ Updating participant details
   <tr>
    <td>
 
-<p id="gdcalert8" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image8.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert9">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image8.png" width="" alt="alt_text" title="image_tooltip">
+![Update patient](https://github.com/artilectnz/documentation/blob/main/UG08%20-%20UpdatePatient.png)
 
    </td>
    <td>
@@ -325,18 +304,9 @@ Prescribing a programme
   <tr>
    <td>
 
-<p id="gdcalert9" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image9.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert10">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image9.png" width="" alt="alt_text" title="image_tooltip">
+![Dashboard](https://github.com/artilectnz/documentation/blob/main/UG09%20-%20Dashboard.png)
 
 <p>
-
-
-<p id="gdcalert10" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image10.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert11">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image10.png" width="" alt="alt_text" title="image_tooltip">
 
    </td>
    <td>
@@ -365,10 +335,8 @@ Find your patient’s name from the Completed Onboarding list or search for your
    <td>
 <h3>
 
-<p id="gdcalert11" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image11.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert12">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+![Patient](https://github.com/artilectnz/documentation/blob/main/UG10%20-%20Patient.png)
 
-
-<img src="images/image11.png" width="" alt="alt_text" title="image_tooltip">
 </h3>
 
 
@@ -408,10 +376,8 @@ Chatting to a patient
    <td>
 <h3>
 
-<p id="gdcalert12" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image12.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert13">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+![Chat](https://github.com/artilectnz/documentation/blob/main/UG11%20-%20Chat.png)
 
-
-<img src="images/image12.png" width="" alt="alt_text" title="image_tooltip">
 </h3>
 
 
