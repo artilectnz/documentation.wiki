@@ -1,8 +1,8 @@
 # Introduction
 
-The purpose of an action plan template is to simplify the workflow for users to create action plans. Configurators or admin users can pre-populate certain fields that are required to build an action plan, and the user can fill in the blanks. By doing so, the number of questions that are presented to the users can be reduced, thus enhancing user experience while providing a sense of ownership to the users.
+The purpose of an action plan template is to simplify the workflow so that participants can create their own action plans. Configurators can pre-populate certain fields that are required to build an action plan, allowing the participant to fill in the blanks. By doing so, the number of questions that are presented to the participant can be reduced, thus enhancing user experience while providing a sense of ownership to participants.
 
-All action plans created from the template will be associated to the `user_objective` episode of care. This special episode is created by the system when a new user record is created.
+All action plans created from the template will be associated to the `self-directed` episode of care. This special episode is created by the system when a participant creates their own action plans.
 
 
 # How to build an Action Plan Template 
