@@ -24,9 +24,6 @@ Managing Multi-Tenancy
 - Setting up modules 
 - Programme Prescription 
 
-White label customers 
-- [Requirements](https://github.com/artilectnz/documentation/wiki/Customer-Requirements-when-building-a-'White-Label'-App) 
-
 
 
 
