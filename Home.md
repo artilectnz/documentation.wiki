@@ -2,7 +2,7 @@
 
 Here are the key documents:
 
-[The Basics: logging in, adding a participant, chat](https://github.com/artilectnz/documentation/wiki/The-Basics:-logging-in,-adding-participants,-chat)
+[Coach Basic](https://github.com/artilectnz/documentation/wiki/Coach-Basics:-logging-in,-adding-participants,-chat)
 
 Coach Admin Guide
 - [Setting up coaches](https://github.com/artilectnz/documentation/wiki/Setting-up-a-new-Coach) 
