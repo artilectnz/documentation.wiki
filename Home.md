@@ -2,9 +2,10 @@
 
 Here are the key documents:
 
-[Coach Basic](https://github.com/artilectnz/documentation/wiki/Coach-Basics:-logging-in,-adding-participants,-chat)
 
-Coach Admin Guide
+
+Coach Guide
+- [Coach Basics](https://github.com/artilectnz/documentation/wiki/Coach-Basics:-logging-in,-adding-participants,-chat)
 - [Setting up coaches](https://github.com/artilectnz/documentation/wiki/Setting-up-a-new-Coach) 
 
 [Templates & Programmes](https://github.com/artilectnz/documentation/wiki/Templates-&-Programmes)
