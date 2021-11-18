@@ -7,6 +7,9 @@ For a walkthrough on how to work with Contentful media files. check[ here](https
 <table>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Adding%20content%20in%20contentful.png)
+
    </td>
    <td>Click <code>Insert media</code> and select an option to link media file.
    </td>
