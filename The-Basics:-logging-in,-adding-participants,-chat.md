@@ -26,9 +26,8 @@ Owner: Megan Franklin
    <td colspan="2" >
 <ol>
 
-<li>
 Logging in
-</li>
+
 </ol>
    </td>
   </tr>
