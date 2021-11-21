@@ -1,4 +1,4 @@
-**## What is the purpose of programmes?** 
+## **What is the purpose of programmes?** 
 
 'Programmes' enable Pukeko to support behaviour change without the need for face-to-face or human interaction. Programmes enable a 'coach' to support behaviour change outside of the barriers of 'place' and 'time'. 
 
@@ -10,7 +10,7 @@ Programmes are delivered through a 'chat' function making the experience feel 'r
 
 Each mode of content delivery works together to enable the Pukeko platform to successfully drive and support behaviour change within minimal human intervention. As a result, the capacity of a coach is hugely increased. 
 
-**## How do templates and action plans fit into programmes?**
+## **How do templates and action plans fit into programmes?**
 
 Programmes can deliver pieces of content inside of a 'template'. Templates take a user away from the chat screen but keep them inside the app. Templates are used to deliver longer forms of content, video, audio, imagery and pdf's. Templates are used to enhance a user experience and to keep them engaged. They are used to make content beautiful. 
 
