@@ -1,18 +1,24 @@
 ## **What is the purpose of programmes?** 
 
-'Programmes' enable Pukeko to support behaviour change without the need for face-to-face or human interaction. Programmes enable a 'coach' to support behaviour change outside of the barriers of 'place' and 'time'. 
+'Programmes' enable Pukeko to support behaviour change without the need for coach interaction. Programmes support behaviour change outside of the barriers of 'place' and 'time', equipping participants with knowledge, skills and behavioural support and therefore confidence to implement change.
 
-Programmes are delivered through a 'chat' function making the experience feel 'real' to a user however, the content delivered does not have to be chat alone. Programmes allow for the delivery of: 
-1. Messages with a familiar user experience of an SMS 
-2. Messages or text delivered through 'templates' 
-3. Content - including audio, video, pdf and imagery delivered through 'templates'
-4. The set up of reminders and action plans 
+Programmes use frequent (often daily) prompts/messaging to engage participants in their target behaviour, while also delivering content to impact skills or knowledge along with way. 
 
-Each mode of content delivery works together to enable the Pukeko platform to successfully drive and support behaviour change within minimal human intervention. As a result, the capacity of a coach is hugely increased. 
+Programmes can be delivered in two ways:
+- through a 'chat' message based experience,
+- to the home page, with prompts to participate in long form content
+The Pukeko platform lets you chose how you want to deliver your program.  We have licensed a number of proven programs, so that you can see how others have utilised these platform features. 
+
+The platform provides a toolbox, allowing you to deliver interventions. These features include:
+1. Deliver messages with a familiar user experience of an SMS 
+2. Enhance messages with additional content, like questionnaire/surveys, reading, videos or audio files.  In order to deliver this additional content, we have created a feature called 'Templates' to make that happen. 
+3. To make content behavioural, we have created a special set of Templates, that allow you to help participants setup behavioural prompts in support of the changes they want to make. These include setting up of reminders, action plans, and trackers.
+
+Each mode of content delivery works together to enable the Pukeko platform to successfully drive and support behaviour change within minimal human intervention. As a result, when coaches are in place, the capacity of a coach is increased. 
 
 ## **How do templates and action plans fit into programmes?**
 
-Programmes can deliver pieces of content inside of a 'template'. Templates take a user away from the chat screen but keep them inside the app. Templates are used to deliver longer forms of content, video, audio, imagery and pdf's. Templates are used to enhance a user experience and to keep them engaged. They are used to make content beautiful. 
+Programmes occur over a timespan, from days to months. Programmes can deliver pieces of content using a Template. Templates allow users to deep dive into content, while keeping them inside the app. Templates are used to deliver longer forms of content, video, audio, imagery and pdf's. Templates are used to enhance a user experience and to keep them engaged. They are used to make content beautiful. 
 
 Action plans enable people to set up reminders and goals for a period of time. A coach is able to control the constraints of these goals as much or as little as they like during the set up.  
 
