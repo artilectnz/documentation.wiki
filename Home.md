@@ -3,6 +3,7 @@
 Here are the key documents:
 
 
+[Introduction](https://github.com/artilectnz/documentation/wiki/Introduction)
 
 Coach Guide
 - [Coach Basics](https://github.com/artilectnz/documentation/wiki/Coach-Basics:-logging-in,-adding-participants,-chat)
