@@ -5,11 +5,12 @@ Here are the key documents:
 
 [Introduction](https://github.com/artilectnz/documentation/wiki/Introduction)
 
-Coaching
+Coaches
 - [Coach Basics](https://github.com/artilectnz/documentation/wiki/Coach-Basics:-logging-in,-adding-participants,-chat)
 - [Setting up coaches](https://github.com/artilectnz/documentation/wiki/Setting-up-a-new-Coach) 
 
 Automating Programmes & Content Delivery
+- Introduction to programmes, templates and action plans 
 - [Building a Template](https://github.com/artilectnz/documentation/wiki/Templates-&-Programmes#building-a-template)
 - [Action Plan Templates](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates)
 - [Creating Content in Contentful](https://github.com/artilectnz/documentation/wiki/Creating-Content-in-Contentful)
