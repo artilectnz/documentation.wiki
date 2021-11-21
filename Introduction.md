@@ -24,3 +24,5 @@ all with the purpose of building self-efficacy in those being coached.
 Key features of the platform are to enable the core Coaching and Behaviour Change Techniques (BCTs) outlined above. These BCTs can be enabled by a Coach, or via a Program (an automated coach). 
 
 The platform can support coaches and their interactions with participants, or it can be configured so that support is automated. 
+
+The documentation on this site is split into support for Coaching, and how to deliver Content & Behaviour Change Programmatically.
