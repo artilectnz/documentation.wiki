@@ -10,7 +10,7 @@ Coaches
 - [Setting up coaches](https://github.com/artilectnz/documentation/wiki/Setting-up-a-new-Coach) 
 
 Automating Programmes & Content Delivery
-[How Pukeko automates programme delivery](https://github.com/artilectnz/documentation/wiki/Introduction-to-building-programmes,-templates-and-action-plans)
+- [How Pukeko automates programme delivery](https://github.com/artilectnz/documentation/wiki/Introduction-to-building-programmes,-templates-and-action-plans)
 - [Building a Template](https://github.com/artilectnz/documentation/wiki/Templates-&-Programmes#building-a-template)
 - [Action Plan Templates](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates)
 - [Creating Content in Contentful](https://github.com/artilectnz/documentation/wiki/Creating-Content-in-Contentful)
