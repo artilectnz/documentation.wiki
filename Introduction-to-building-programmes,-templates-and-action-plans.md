@@ -27,3 +27,5 @@ Action plans can be used to:
 2. Set more personable goals. 
 
 Action plans enable participants to build habits and change their behaviours so that they feel confident in their capability to achieve their goals and be the best version of themselves. 
+
+## **How does a participant receive a programme** 
