@@ -11,10 +11,10 @@ The Pukeko platform lets you chose how you want to deliver your programme.  We h
 
 The platform provides a toolbox, allowing you to deliver interventions. These features include:
 1. Deliver messages with a familiar messaging experience, much like SMS 
-2. Enhance messages with additional content, like questionnaire/surveys, reading, videos or audio files.  To deliver this additional content, we have created a feature called <Templates> to make that happen. 
-3. To make content behavioural, we have created a special set of Templates, that allow you to help participants setup behavioural prompts in support of the changes they want to make. These include setting up of reminders, action plans, and trackers.
+2. Enhance messages with additional content, like questionnaire/surveys, reading, videos or audio files.  To deliver this additional content, we have created a feature called `Templates` to make that happen. 
+3. To make content behavioural, we have created a special set of `Templates`, that allow you to help participants setup behavioural prompts in support of the changes they want to make. We call this type of `Template` an `Action Plan`, and they allow setting up of reminders, action plans, and trackers.
 
-Each mode of content delivery works together to enable the Pukeko platform to successfully drive and support behaviour change within minimal human intervention. As a result, when coaches are in place, the capacity of a coach is increased. 
+Each mode of content delivery works together to enable the Pukeko platform to successfully drive and support behaviour change within minimal human intervention. Programs can be used alone, or in concert with Coaches. 
 
 ## **How do templates and action plans fit into programmes?**
 
