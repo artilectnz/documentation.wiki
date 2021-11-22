@@ -1,13 +1,13 @@
 ## **Automating Coaching** 
 
-'Programmes' are a feature that enables Pukeko to support behaviour change without the need for coach interaction. Programmes support behaviour change over time, equipping participants with knowledge, skills and behavioural support, building their confidence to implement change.
+`Programmes` are a feature that enables Pukeko to support behaviour change without the need for coach interaction. `Programmes` support behaviour change over time, equipping participants with knowledge, skills and behavioural support, building their confidence to implement change.
 
-Programmes use frequent (often daily) prompts/messaging to engage participants in their target behaviour, while also delivering content to improve skills or knowledge along the way. 
+`Programmes` use frequent (often daily) prompts/messaging to engage participants in their target behaviour, while also delivering content to improve skills or knowledge along the way. 
 
-Programmes can be delivered in two ways:
+`Programmes` can be delivered in two ways:
 - through a 'chat' message based experience,
 - to the home page, with prompts to engage in long form content like vides, audio or articles.
-The Pukeko platform lets you chose how you want to deliver your programme.  We have licensed a number of proven programs, so that you can see how others have utilised these platform features. 
+The Pukeko platform lets you chose how you want to deliver your programme.  We have licensed a number of proven programmes, so that you can see how others have utilised these platform features. 
 
 The platform provides a toolbox, allowing you to deliver interventions. These features include:
 1. Deliver messages with a familiar messaging experience, much like SMS 
