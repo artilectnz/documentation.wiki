@@ -28,4 +28,13 @@ Action plans can be used to:
 
 Action plans enable participants to build habits and change their behaviours so that they feel confident in their capability to achieve their goals and be the best version of themselves. 
 
-## **How does a participant receive a programme** 
+## **How does a participant receive a programme?** 
+
+Participants will only access programmes that their coach(es) has prescribed them and are able to engage in multiple programmes at once. 
+
+This...  
+1. Enables a coach to tailor the content a participant receives to align with their needs 
+2. Enables a coach to deliver to a diverse population 
+3. Enables a coach to deliver to multiple participants at once 
+4. Enables a coach (and organisation) to continue to develop new programme offerings alongside their existing programmes 
+5. Enables a coach to prescribe multiple programmes to a participant at a single time 
