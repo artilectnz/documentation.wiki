@@ -29,7 +29,7 @@ The Pukeko platform lets you chose how you want to deliver your programme.
 </table>
 
 
-The platform provides a toolbox, allowing you to deliver interventions. These features include:
+The platform provides a toolbox, allowing you to deliver interventions. Features include:
 1. Deliver messages with a familiar messaging experience, much like SMS 
 2. Enhance messages with additional content, like questionnaire/surveys, reading, videos or audio files.  To deliver this additional content, we have created a feature called `Templates` to make that happen. 
 3. To make content behavioural, we have created a special set of `Templates`, that allow you to help participants setup behavioural prompts in support of the changes they want to make. We call this type of `Template` an `Action Plan Template`, and they allow setting up of reminders, action plans, and trackers.
