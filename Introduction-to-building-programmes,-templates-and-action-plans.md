@@ -4,15 +4,37 @@
 
 `Programmes` use frequent (often daily) prompts/messaging to engage participants in their target behaviour, while also delivering content to improve skills or knowledge along the way. 
 
-`Programmes` can be delivered in two ways:
-- through a 'chat' message based experience,
-- to the home page, with prompts to engage in long form content like vides, audio or articles.
-The Pukeko platform lets you chose how you want to deliver your programme.  We have licensed a number of proven programmes, so that you can see how others have utilised these platform features. 
+The Pukeko platform lets you chose how you want to deliver your programme.  
+
+## Programme Content can be delivered in Messaging, or to Home Feed
+
+<table>
+  <tr>
+   <td>
+
+
+![Image 1](https://github.com/artilectnz/documentation/blob/main/IMG_5904.PNG)
+
+   </td>
+   <td>
+
+
+![Image 2](https://github.com/artilectnz/documentation/blob/main/IMG_5903.PNG)
+
+   </td>
+
+   <td>`Programmes` can be delivered in two ways: through a 'chat' message based experience, or to the home page, with prompts to engage in long form content like vides, audio or articles.
+   </td>
+  </tr>
+</table>
+
 
 The platform provides a toolbox, allowing you to deliver interventions. These features include:
 1. Deliver messages with a familiar messaging experience, much like SMS 
 2. Enhance messages with additional content, like questionnaire/surveys, reading, videos or audio files.  To deliver this additional content, we have created a feature called `Templates` to make that happen. 
 3. To make content behavioural, we have created a special set of `Templates`, that allow you to help participants setup behavioural prompts in support of the changes they want to make. We call this type of `Template` an `Action Plan Template`, and they allow setting up of reminders, action plans, and trackers.
+
+We have licensed a number of proven programmes, so that you can see how others have utilised these platform features. 
 
 Each mode of content delivery works together to enable the Pukeko platform to successfully drive and support behaviour change within minimal human intervention. Programs can be used alone, or to extend the capacity of Coaches. 
 
