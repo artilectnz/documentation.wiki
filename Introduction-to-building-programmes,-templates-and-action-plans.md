@@ -40,7 +40,7 @@ Each mode of content delivery works together to enable the Pukeko platform to su
 
 ## **How do templates and action plans fit into programmes?**
 
-Programmes occur over a timespan, from days to months. Programmes can deliver pieces of content using a Template. Templates allow users to deep dive into content, while keeping them inside the app. Templates are used to deliver longer forms of content, video, audio, imagery and pdf's. Templates are used to enhance a user experience and to keep them engaged. They are used to make content beautiful. 
+Programmes occur over a timespan, from days to months. Programmes can deliver pieces of content using a Template. Templates are a means of delivering content, or questionnaires, or both, while keeping participants within the app. Templates can be used to deliver longer forms of written content, along with video, audio, imagery and pdf's. Templates are used to enhance a user experience and to keep them engaged. They are used to make content beautiful. 
 
 Action plans enable people to set up reminders and goals for a period of time. A coach is able to control the constraints of these goals as much or as little as they like during the set up. This means a coach is able to prescribe an 'action/goal/reminder' to a participant OR a participant is able to set this up themselves. 
 
