@@ -17,6 +17,7 @@ Automating Programmes & Content Delivery
 - [Importing Media into Contentful](https://github.com/artilectnz/documentation/wiki/Importing-Media-into-Contentful)
 - [Contentful Cheat Sheet](https://github.com/artilectnz/documentation/wiki/Contentful-'Cheat-Sheet')
 - Setting up a Programme Spreadsheet and linking back to templates
+- Timing convention of a programme 
 
 Setting up tags 
 - Global tags 
