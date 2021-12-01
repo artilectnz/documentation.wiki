@@ -234,7 +234,7 @@ The actual Program Google Sheet has additional columns to manage more complexity
 * Adding in Action Plans (helping participants to set up Goals, Trackers, or their own Action Plans) 
 * Adding in External Content links (YouTube, Spotify, Web)
 
-A detail specification and requirements of columns can be found here: 
+A detail specification and requirements of columns can be found [here](https://github.com/artilectnz/documentation/wiki/Creating-Programmes:-Spreadsheet-requirements): 
 
 The spreadsheet template is standard for all programmes - with several components to consider. The basic template is outlined below. 
 
