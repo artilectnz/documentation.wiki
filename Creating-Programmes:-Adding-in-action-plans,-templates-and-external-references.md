@@ -56,5 +56,7 @@ Copy this.
 </table>
 
 
-Note:
+Important notes:
 * If you want to swap in and out templates - or add in new ones you must directly SAVE your programme from the portal (i.e. changes will NOT automatically save) 
+* A template will be accompanied by whatever text you have included in the 'content text' column. 
+* If you want to send a template in isolation the 'content text' column should be filled with a spacebar only (i.e. it requires some form of content) 
