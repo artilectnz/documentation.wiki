@@ -42,7 +42,7 @@ Program components include:
 </table>
 
 
-Programs are configured in a spreadsheet - specifically a Google Sheet. 
+Programs are configured in a spreadsheet - specifically a Google Sheet (see Fig 1). 
 
 There are a number of controls in the spreadsheet that manage how message based interventions are delivered. 
 
@@ -201,4 +201,5 @@ A detailed specification and requirements of columns can be found [here](https:/
 
 The spreadsheet template is standard for all programmes - with several components to consider. The basic template is outlined below.  
 
+Fig 1.
 ![](https://github.com/artilectnz/documentation/blob/main/Screen%20Shot%202021-12-01%20at%203.14.39%20PM.png)
