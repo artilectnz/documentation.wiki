@@ -153,81 +153,9 @@ The syntax for expressing Conditions is: $X=’Yes please’ or $X=’Can I star
 <img src="images/image4.png" width="" alt="alt_text" title="image_tooltip">
 
    </td>
-   <td>So let’s look at this example
+   <td>So let’s look at this example...
 
-<table>
-  <tr>
-   <td><strong>A</strong>
-   </td>
-   <td><strong>B</strong>
-   </td>
-   <td><strong>C</strong>
-   </td>
-   <td><strong>E</strong>
-   </td>
-   <td><strong>F</strong>
-   </td>
-   <td><strong>G</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>Demo
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>1
-   </td>
-   <td>
-   </td>
-   <td>Hi there and welcome to MoodFit! Your six week mood management….
-   </td>
-  </tr>
-  <tr>
-   <td>Demo
-   </td>
-   <td>1
-   </td>
-   <td>
-   </td>
-   <td>10
-   </td>
-   <td>Yes please, Can I start a bit later?
-   </td>
-   <td>To get started we thought we’d start with ‘why am i feeling down? Are you ready to get started?
-   </td>
-  </tr>
-  <tr>
-   <td>Demo
-   </td>
-   <td>10
-   </td>
-   <td>$x=’Yes please’
-   </td>
-   <td>20
-   </td>
-   <td>
-   </td>
-   <td>Great
-   </td>
-  </tr>
-  <tr>
-   <td>Demo
-   </td>
-   <td>10
-   </td>
-   <td>$x=’Can I start a bit later?’
-   </td>
-   <td>30
-   </td>
-   <td>
-   </td>
-   <td>No worries - we will be back in touch tomorrow
-   </td>
-  </tr>
-</table>
-
+![](https://github.com/artilectnz/documentation/blob/main/Example_Program_Table.JPG)
 
    </td>
   </tr>
@@ -243,10 +171,7 @@ Conditions are used to create branching logic. And the Stage_IDs, and previous_s
   <tr>
    <td>
 
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image5.jpg" width="" alt="alt_text" title="image_tooltip">
+![](https://github.com/artilectnz/documentation/blob/main/Content_Template_Message.jpg)
 
    </td>
    <td>Messages can be used to introduce content, or behaviour change techniques (like creating action plans), or ‘workouts’. 
@@ -266,103 +191,9 @@ These include
   <tr>
    <td colspan="2" >If we extend the example above, two additional columns come into play in order to introduce more complex message based interactions: Content_Type and External_Reference
 
-<table>
-  <tr>
-   <td><strong>A</strong>
-   </td>
-   <td><strong>B</strong>
-   </td>
-   <td><strong>C</strong>
-   </td>
-   <td><strong>E</strong>
-   </td>
-   <td><strong>F</strong>
-   </td>
-   <td><strong>G</strong>
-   </td>
-   <td><strong>H</strong>
-   </td>
-   <td><strong>K</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td><strong>Prev_Stage_ID</strong>
-   </td>
-   <td><strong>Condition</strong>
-   </td>
-   <td><strong>Stage_ID</strong>
-   </td>
-   <td>
-   </td>
-   <td><strong>Content_Text</strong>
-   </td>
-   <td><strong>Content_Type</strong>
-   </td>
-   <td><strong>external_reference</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>Demo
-   </td>
-   <td>10
-   </td>
-   <td>$x=’Yes please’
-   </td>
-   <td>20
-   </td>
-   <td>
-   </td>
-   <td>Great
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Demo
-   </td>
-   <td>10
-   </td>
-   <td>$x=’Can I start a bit later?’
-   </td>
-   <td>30
-   </td>
-   <td>
-   </td>
-   <td>No worries - we will be back in touch tomorrow
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Demo
-   </td>
-   <td>20
-   </td>
-   <td>
-   </td>
-   <td>40
-   </td>
-   <td>
-   </td>
-   <td>Awesome. Time to track your mood
-   </td>
-   <td>Text and Template
-   </td>
-   <td>J48rLmfhdyLvuyDgQskK
-   </td>
-  </tr>
-</table>
-
+![](https://github.com/artilectnz/documentation/blob/main/Example_Program_Table_w_Template.JPG)
 
 There are three different Content Types:
-
-
 
 * Text
 * Text and Template
@@ -377,11 +208,7 @@ Full instructions can be found [here](https://github.com/artilectnz/documentatio
 </table>
 
 
-A detail specification and requirements of columns can be found 
-
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "here"). Did you generate a TOC? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-[here](#heading=h.eh7mlra8wsas): 
+A detail specification and requirements of columns can be found [here](https://github.com/artilectnz/documentation/wiki/Creating-Programmes:-Spreadsheet-requirements)
 
 The spreadsheet template is standard for all programmes - with several components to consider. The basic template is outlined below.  
 
