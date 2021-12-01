@@ -5,7 +5,7 @@
   <tr>
    <td>
 
-![](https://github.com/artilectnz/documentation/blob/main/IntroText.jpg)
+![](https://github.com/artilectnz/documentation/blob/main/IntroText.png)
 
    </td>
    <td>Programs:
