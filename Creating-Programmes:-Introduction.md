@@ -44,11 +44,11 @@ Program components include:
 
 Programs are configured in a spreadsheet - specifically a Google Sheet (). 
 
+## **Controlling a programme**
+
 There are a number of controls in the spreadsheet that manage how message based interventions are delivered. 
 
 The key controls are:
-
-
 
 * Program Name
 * Stage ID (think of this as a line number in a program)
