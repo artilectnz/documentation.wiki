@@ -1,0 +1,48 @@
+## **Overview**
+
+When building a programme you might want to deliver content outside of a message. This could be a template (to make content look beautiful), an action plan (to allow a user to establish goals and set up reminders) or an external reference (to link users to other interesting content such as YouTube videos or articles). 
+
+You can find how you can set up: 
+* A template: [here](https://github.com/artilectnz/documentation/wiki/Creating-a-template)
+* An action plan: [here](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates) 
+* An external reference: here  
+
+Once you have created these plans you will want to integrate them into your programme so they are automatically delivered to a participant. A Google Spreadsheet allows you to do this. 
+
+Referring to the google spreadsheet template you will see that column K allows for an ‘External Reference’. This is where you will insert a reference to the template/action plan/external reference. 
+
+The steps to achieving this are as follows: 
+
+
+<table>
+  <tr>
+   <td>
+   </td>
+   <td>From the portal click on the templates tab. 
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Select ‘Edit’ on the survey/action plan/external link template you would like to insert.  
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Highlight the final piece of the URL of the template you have selected (see image for reference). 
+<p>
+Copy this. 
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Paste this reference inside Column K (External_reference) of the row you want to send the template. 
+   </td>
+  </tr>
+</table>
+
+
+Note:
+* If you want to swap in and out templates - or add in new ones you must directly SAVE your programme from the portal (i.e. changes will NOT automatically save) 
