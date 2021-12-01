@@ -5,7 +5,10 @@
   <tr>
    <td>
 
-![](https://github.com/artilectnz/documentation/blob/main/Programme%20example%201.png)
+<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+
+<img src="images/image1.jpg" width="" alt="alt_text" title="image_tooltip">
 
    </td>
    <td>Programs:
@@ -42,23 +45,21 @@ Program components include:
 </table>
 
 
-**Programs are configured in a spreadsheet - specifically a Google Sheet.**
-
-Here is an example of what a spreadsheet template looks like. 
-
-![](https://github.com/artilectnz/documentation/blob/main/google%20sheet%20.png)
-
-## **Controlling a spreadsheet**
+Programs are configured in a spreadsheet - specifically a Google Sheet. 
 
 There are a number of controls in the spreadsheet that manage how message based interventions are delivered. 
 
 The key controls are:
-* Program Name (intervention code)
+
+
+
+* Program Name
 * Stage ID (think of this as a line number in a program)
 * Previous Stage ID (i.e. what comes before the current line. Sometimes there could be numerous lines)
 * The content text (i.e. the words that appear in the message interface)
 * Responses offered (i.e. answer options)
-* Conditions (i.e. where we can make a logical comparison
+* Conditions (i.e. where we can make a logical comparison)
+* 
 
 <table>
   <tr>
@@ -67,7 +68,7 @@ Control
    </td>
    <td>Column
    </td>
-   <td>Description
+   <td colspan="2" >Description
    </td>
   </tr>
   <tr>
@@ -75,7 +76,7 @@ Control
    </td>
    <td>A
    </td>
-   <td>This is the name of your program
+   <td colspan="2" >This is the name of your program
 <p>
 Titled: Intervention_Plan Code
    </td>
@@ -87,10 +88,13 @@ Titled: Intervention_Plan Code
    </td>
    <td>
 
-![](https://github.com/artilectnz/documentation/blob/main/Content%20text.png)
+<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-<p>
-The words that are presented to the participant in each message 
+
+<img src="images/image2.png" width="" alt="alt_text" title="image_tooltip">
+
+   </td>
+   <td>The words that are presented to the participant in each message 
    </td>
   </tr>
   <tr>
@@ -100,10 +104,13 @@ The words that are presented to the participant in each message
    </td>
    <td>
 
-![](https://github.com/artilectnz/documentation/blob/main/Responses%20offered.png)
+<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-<p>
-These are answers that the participant can use to reply to messages
+
+<img src="images/image3.png" width="" alt="alt_text" title="image_tooltip">
+
+   </td>
+   <td>These are answers that the participant can use to reply to messages
    </td>
   </tr>
   <tr>
@@ -111,7 +118,7 @@ These are answers that the participant can use to reply to messages
    </td>
    <td>C
    </td>
-   <td>This is how as a programme designer you can configure logical comparisons on answers offered by participants, thereby branching message content based on replies. 
+   <td colspan="2" >This is how as a program designer you can configure logical comparisons on answers offered by participants, thereby branching message content based on replies. 
 <p>
 The syntax for expressing Conditions is: $X=’Yes please’ or $X=’Can I start a bit later?’. 
    </td>
@@ -121,7 +128,7 @@ The syntax for expressing Conditions is: $X=’Yes please’ or $X=’Can I star
    </td>
    <td>E
    </td>
-   <td>This is the line number for each message
+   <td colspan="2" >This is the line number for each message
    </td>
   </tr>
   <tr>
@@ -129,7 +136,7 @@ The syntax for expressing Conditions is: $X=’Yes please’ or $X=’Can I star
    </td>
    <td>B
    </td>
-   <td>This(these) is/are the line number(s) for messages that come beforehand
+   <td colspan="2" >This(these) is/are the line number(s) for messages that come beforehand
    </td>
   </tr>
 </table>
@@ -140,7 +147,10 @@ The syntax for expressing Conditions is: $X=’Yes please’ or $X=’Can I star
   <tr>
    <td>
 
-![](https://github.com/artilectnz/documentation/blob/main/programme%20example%202.png)
+<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+
+<img src="images/image4.png" width="" alt="alt_text" title="image_tooltip">
 
    </td>
    <td>So let’s look at this example
@@ -226,16 +236,153 @@ The syntax for expressing Conditions is: $X=’Yes please’ or $X=’Can I star
 
 Conditions are used to create branching logic. And the Stage_IDs, and previous_stage_IDs are the means for managing branched content. 
 
-The actual Program Google Sheet has additional columns to manage more complexity, specifically to allow for:
 
 
 
-* Adding in Templates (Surveys, Content, Questionnaires) to accompany a message
-* Adding in Action Plans (helping participants to set up Goals, Trackers, or their own Action Plans) 
-* Adding in External Content links (YouTube, Spotify, Web)
+<table>
+  <tr>
+   <td>
 
-A detail specification and requirements of columns can be found [here](https://github.com/artilectnz/documentation/wiki/Creating-Programmes:-Spreadsheet-requirements)
+<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-The spreadsheet template is standard for all programmes - with several components to consider. The basic template is outlined below. 
+
+<img src="images/image5.jpg" width="" alt="alt_text" title="image_tooltip">
+
+   </td>
+   <td>Messages can be used to introduce content, or behaviour change techniques (like creating action plans), or ‘workouts’. 
+<p>
+These include
+<ul>
+
+<li>Adding in Templates (Surveys, Content, Questionnaires) to accompany a message
+
+<li>Adding in Action Plans (helping participants to set up Goals, Trackers, or their own Action Plans) 
+
+<li>Adding in External Content links (YouTube, Spotify, Web)
+</li>
+</ul>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="2" >If we extend the example above, two additional columns come into play in order to introduce more complex message based interactions: Content_Type and External_Reference
+
+<table>
+  <tr>
+   <td><strong>A</strong>
+   </td>
+   <td><strong>B</strong>
+   </td>
+   <td><strong>C</strong>
+   </td>
+   <td><strong>E</strong>
+   </td>
+   <td><strong>F</strong>
+   </td>
+   <td><strong>G</strong>
+   </td>
+   <td><strong>H</strong>
+   </td>
+   <td><strong>K</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Prev_Stage_ID</strong>
+   </td>
+   <td><strong>Condition</strong>
+   </td>
+   <td><strong>Stage_ID</strong>
+   </td>
+   <td>
+   </td>
+   <td><strong>Content_Text</strong>
+   </td>
+   <td><strong>Content_Type</strong>
+   </td>
+   <td><strong>external_reference</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>Demo
+   </td>
+   <td>10
+   </td>
+   <td>$x=’Yes please’
+   </td>
+   <td>20
+   </td>
+   <td>
+   </td>
+   <td>Great
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Demo
+   </td>
+   <td>10
+   </td>
+   <td>$x=’Can I start a bit later?’
+   </td>
+   <td>30
+   </td>
+   <td>
+   </td>
+   <td>No worries - we will be back in touch tomorrow
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Demo
+   </td>
+   <td>20
+   </td>
+   <td>
+   </td>
+   <td>40
+   </td>
+   <td>
+   </td>
+   <td>Awesome. Time to track your mood
+   </td>
+   <td>Text and Template
+   </td>
+   <td>J48rLmfhdyLvuyDgQskK
+   </td>
+  </tr>
+</table>
+
+
+There are three different Content Types:
+
+
+
+* Text
+* Text and Template
+* Text and Action Plan
+
+The external reference is a pointer to the Template that will be invoked by the message.
+
+Full instructions can be found [here](https://github.com/artilectnz/documentation/wiki/Creating-Programmes:-Adding-in-action-plans,-templates-and-external-references).
+
+   </td>
+  </tr>
+</table>
+
+
+A detail specification and requirements of columns can be found 
+
+<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "here"). Did you generate a TOC? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+[here](#heading=h.eh7mlra8wsas): 
+
+The spreadsheet template is standard for all programmes - with several components to consider. The basic template is outlined below.  
 
 ![](https://github.com/artilectnz/documentation/blob/main/Screen%20Shot%202021-12-01%20at%203.14.39%20PM.png)
