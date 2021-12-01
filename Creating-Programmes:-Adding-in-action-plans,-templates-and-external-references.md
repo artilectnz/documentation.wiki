@@ -9,9 +9,9 @@
    </td>
    <td>
 When building a programme you might want to deliver content in addition to a message. Your options are:
-- adding in additional content and/or questionnaires (or both)
-- links to external content (i.e. podcasts, weblinks, youtube etc.)
-- introduce behaviour change techniques like action planning, trackers, self-monitoring etc.  
+<li>adding in additional content and/or questionnaires (or both)</li>
+<li>links to external content (i.e. podcasts, weblinks, youtube etc.)</li>
+<li>introduce behaviour change techniques like action planning, trackers, self-monitoring etc.</li>
    </td>
   </tr>
 </table>
@@ -21,7 +21,10 @@ Setup guides for each:
 * An action plan: [here](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates) 
 * An external reference: here  
 
-Referring to the google spreadsheet template you will see that column K allows for an ‘External Reference’. This is where you will insert a reference to the template/action plan/external reference. 
+Referring to the google spreadsheet template you will see that column K allows for an ‘External Reference’. This is where you will insert a reference to the template/action plan/external reference. You will need to ensure column H is populated with either:
+<li>Text</li>
+<li>Text and Template</li>
+<li>Text and Action Plan</li>
 
 ![](https://github.com/artilectnz/documentation/blob/main/google%20sheet%20.png)
 
