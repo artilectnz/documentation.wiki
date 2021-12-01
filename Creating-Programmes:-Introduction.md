@@ -201,5 +201,5 @@ A detailed specification and requirements of columns can be found [here](https:/
 
 The spreadsheet template is standard for all programmes - with several components to consider. The basic template is outlined below.  
 
-Fig 1.
+## Fig 1.
 ![](https://github.com/artilectnz/documentation/blob/main/Screen%20Shot%202021-12-01%20at%203.14.39%20PM.png)
