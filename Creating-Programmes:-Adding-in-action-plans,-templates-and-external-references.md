@@ -59,7 +59,7 @@ Copy this.
 
 Once you have completed these steps and saved (or uploaded) your programme a user will the automatically receive the associated template. You will not be required to manually send this to them. Essentially this enables you to provide engaging content and support your participants with resources and tools without the requirements to be 'hands on'. 
 
-Important notes:
+**Important notes:**
 * If you want to swap in and out templates - or add in new ones you must directly SAVE your programme from the portal (i.e. changes will NOT automatically save) 
 * A template will be accompanied by whatever text you have included in the 'content text' column. 
 * If you want to send a template in isolation the 'content text' column should be filled with a spacebar only (i.e. it requires some form of content) 
