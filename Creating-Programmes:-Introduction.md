@@ -56,7 +56,7 @@ The key controls are:
 * The content text (i.e. the words that appear in the message interface)
 * Responses offered (i.e. answer options)
 * Conditions (i.e. where we can make a logical comparison)
-* 
+
 
 <table>
   <tr>
@@ -85,10 +85,7 @@ Titled: Intervention_Plan Code
    </td>
    <td>
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image2.png" width="" alt="alt_text" title="image_tooltip">
+![](https://github.com/artilectnz/documentation/blob/main/Message.png)
 
    </td>
    <td>The words that are presented to the participant in each message 
@@ -101,10 +98,7 @@ Titled: Intervention_Plan Code
    </td>
    <td>
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image3.png" width="" alt="alt_text" title="image_tooltip">
+![](https://github.com/artilectnz/documentation/blob/main/Responses.png)
 
    </td>
    <td>These are answers that the participant can use to reply to messages
@@ -144,10 +138,7 @@ The syntax for expressing Conditions is: $X=’Yes please’ or $X=’Can I star
   <tr>
    <td>
 
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/image4.png" width="" alt="alt_text" title="image_tooltip">
+![](https://github.com/artilectnz/documentation/blob/main/Message%2BResponses.png)
 
    </td>
    <td>So let’s look at this example...
@@ -187,6 +178,7 @@ These include
   </tr>
   <tr>
    <td colspan="2" >If we extend the example above, two additional columns come into play in order to introduce more complex message based interactions: Content_Type and External_Reference
+
 
 ![](https://github.com/artilectnz/documentation/blob/main/Example_Program_Table_w_Template.JPG)
 
