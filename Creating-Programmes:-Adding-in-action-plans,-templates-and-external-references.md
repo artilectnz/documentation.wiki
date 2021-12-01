@@ -17,6 +17,9 @@ The steps to achieving this are as follows:
 <table>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Portal%20screenshot.png)
+
    </td>
    <td>From the portal click on the templates tab. 
    </td>
