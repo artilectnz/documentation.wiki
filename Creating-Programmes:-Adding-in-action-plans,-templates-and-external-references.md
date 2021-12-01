@@ -57,6 +57,7 @@ Copy this.
   </tr>
 </table>
 
+Once you have completed these steps and saved (or uploaded) your programme a user will the automatically receive the associated template. You will not be required to manually send this to them. Essentially this enables you to provide engaging content and support your participants with resources and tools without the requirements to be 'hands on'. 
 
 Important notes:
 * If you want to swap in and out templates - or add in new ones you must directly SAVE your programme from the portal (i.e. changes will NOT automatically save) 
