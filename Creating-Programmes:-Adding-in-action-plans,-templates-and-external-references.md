@@ -14,8 +14,6 @@ When building a programme you might want to deliver content in addition to a mes
 - introduce behaviour change techniques like action planning, trackers, self-monitoring etc.  
    </td>
   </tr>
-  <tr>
-   <td>
 </table>
 
 Setup guides for each: 
