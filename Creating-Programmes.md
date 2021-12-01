@@ -238,4 +238,4 @@ A detail specification and requirements of columns can be found here:
 
 The spreadsheet template is standard for all programmes - with several components to consider. The basic template is outlined below. 
 
-![](https://github.com/artilectnz/documentation/blob/main/google%20sheet%20.png)
+![](https://github.com/artilectnz/documentation/blob/main/Screen%20Shot%202021-12-01%20at%203.14.39%20PM.png)
