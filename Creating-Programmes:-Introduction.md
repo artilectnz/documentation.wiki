@@ -42,7 +42,7 @@ Program components include:
 </table>
 
 
-Programs are configured in a spreadsheet - specifically a Google Sheet (see Fig 1). 
+Programs are configured in a spreadsheet - specifically a Google Sheet (). 
 
 There are a number of controls in the spreadsheet that manage how message based interventions are delivered. 
 
