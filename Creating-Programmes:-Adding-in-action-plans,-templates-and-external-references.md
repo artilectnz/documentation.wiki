@@ -26,12 +26,18 @@ The steps to achieving this are as follows:
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/edit%20programme.png)
+
    </td>
    <td>Select ‘Edit’ on the survey/action plan/external link template you would like to insert.  
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Highlight%20link.png)
+
    </td>
    <td>Highlight the final piece of the URL of the template you have selected (see image for reference). 
 <p>
