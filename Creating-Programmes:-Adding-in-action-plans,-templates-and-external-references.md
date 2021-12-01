@@ -1,17 +1,31 @@
 ## **Overview**
 
-When building a programme you might want to deliver content outside of a message. This could be a template (to make content look beautiful), an action plan (to allow a user to establish goals and set up reminders) or an external reference (to link users to other interesting content such as YouTube videos or articles). 
+<table>
+  <tr>
+   <td>
 
-You can find how you can set up: 
+![](https://github.com/artilectnz/documentation/blob/main/Content_Template_Message.jpg)
+
+   </td>
+   <td>
+When building a programme you might want to deliver content in addition to a message. Your options are:
+- adding in additional content and/or questionnaires (or both)
+- links to external content (i.e. podcasts, weblinks, youtube etc.)
+- introduce behaviour change techniques like action planning, trackers, self-monitoring etc.  
+   </td>
+  </tr>
+  <tr>
+   <td>
+</table>
+
+Setup guides for each: 
 * A template: [here](https://github.com/artilectnz/documentation/wiki/Creating-a-template)
 * An action plan: [here](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates) 
 * An external reference: here  
 
-Once you have created these plans you will want to integrate them into your programme so they are automatically delivered to a participant. A Google Spreadsheet allows you to do this. 
+Referring to the google spreadsheet template you will see that column K allows for an ‘External Reference’. This is where you will insert a reference to the template/action plan/external reference. 
 
 ![](https://github.com/artilectnz/documentation/blob/main/google%20sheet%20.png)
-
-Referring to the google spreadsheet template you will see that column K allows for an ‘External Reference’. This is where you will insert a reference to the template/action plan/external reference. 
 
 The steps to achieving this are as follows: 
 
