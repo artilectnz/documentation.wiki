@@ -9,6 +9,8 @@ You can find how you can set up:
 
 Once you have created these plans you will want to integrate them into your programme so they are automatically delivered to a participant. A Google Spreadsheet allows you to do this. 
 
+![](https://github.com/artilectnz/documentation/blob/main/google%20sheet%20.png)
+
 Referring to the google spreadsheet template you will see that column K allows for an ‘External Reference’. This is where you will insert a reference to the template/action plan/external reference. 
 
 The steps to achieving this are as follows: 
@@ -50,7 +52,7 @@ Copy this.
 ![](https://github.com/artilectnz/documentation/blob/main/External%20reference.png)
 
    </td>
-   <td>Paste this reference inside Column K (External_reference) of the row you want to send the template. 
+   <td>Paste this reference inside Column K (External_reference) of the row you want a participant to receive a template. 
    </td>
   </tr>
 </table>
