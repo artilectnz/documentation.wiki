@@ -46,6 +46,9 @@ Copy this.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/External%20reference.png)
+
    </td>
    <td>Paste this reference inside Column K (External_reference) of the row you want to send the template. 
    </td>
