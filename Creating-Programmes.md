@@ -237,3 +237,5 @@ The actual Program Google Sheet has additional columns to manage more complexity
 A detail specification and requirements of columns can be found here: 
 
 The spreadsheet template is standard for all programmes - with several components to consider. The basic template is outlined below. 
+
+![](https://github.com/artilectnz/documentation/blob/main/google%20sheet%20.png)
