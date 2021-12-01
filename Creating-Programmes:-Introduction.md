@@ -42,7 +42,7 @@ Program components include:
 </table>
 
 
-Programs are configured in a spreadsheet - specifically a Google Sheet (). 
+Programs are configured in a spreadsheet - specifically a Google Sheet (Figure 1.). 
 
 ## **Controlling a programme**
 
