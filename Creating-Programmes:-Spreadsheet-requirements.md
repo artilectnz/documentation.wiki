@@ -145,8 +145,25 @@ Requirements
 
 ![](https://github.com/artilectnz/documentation/blob/main/Column%20F.png)
 
+![](https://github.com/artilectnz/documentation/blob/main/Colum%20F%202.png)
+
    </td>
    <td><strong>Column F: responses_offerred </strong>
+<p>
+Responses are used to enable a participant to be actively engaged with their programme and to enable the content and/or messages they receive to be personalised to their needs and wants. 
+
+As a coach responses offered can be used as a tool to driven certain messages to certain subgroups only. For instance you might ask a participant if they would like to learn more and offer the responses 'Yes' and 'No'. If a participant were to click 'Yes' then you would want them to receive the content but if they pressed 'No' then you would not. 
+
+Responses offered related directly to the 'Conditions' of the following rows therefore, it is important that each response is then recognised as a condition also. 
+
+Important Notes:
+* All responses should be included as a subsequent 'condition' 
+* Responses should be seperated by a comma and a space bar 
+* You can include multiple response options 
+* Responses could be a single word or a sentence 
+* Responses should NOT include a comma in them (the intervention engine will read this as a seperate response)
+</p>
+
    </td>
   </tr>
   <tr>
