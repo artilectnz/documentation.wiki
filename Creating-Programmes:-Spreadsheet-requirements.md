@@ -23,6 +23,9 @@ Dependent on the context of the piece of content being delivered the following c
 <table>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20A.png)
+
    </td>
    <td><strong>Column A: intervention_plan_code</strong>
 <p>
@@ -46,6 +49,8 @@ Requirements:
    <td>
 
 ![](https://github.com/artilectnz/documentation/blob/main/Column%20B%201.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20B%202.png)
 
    </td>
    <td><strong>Column B: prev_stage_id </strong>
@@ -98,6 +103,9 @@ Requirements:
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20D.png)
+
    </td>
    <td><strong>Column D: time_delay </strong>
 <p>
@@ -108,6 +116,9 @@ For more information please see the time delay convention document.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20E.png)
+
    </td>
    <td><strong>Column E: stage_id</strong>
 <p>
