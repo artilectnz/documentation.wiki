@@ -17,7 +17,7 @@ Templates open their own screen within the app. Templates may have 1 or more pag
 
 Here you can see how both rich text (inclusive of bolding) and a question can be delivered through a template. This is the user experience. Templates are built to optimise the user experience.
 
-Templates can be directed to appear to a user through both chat and on their 'Home' screen. 
+Templates can be directed to appear to a user through both chat and/or on their 'Home' screen. 
 
 ### **How can you build a template?** 
 
