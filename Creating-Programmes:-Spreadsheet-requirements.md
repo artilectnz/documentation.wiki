@@ -64,7 +64,9 @@ Requirements:
 
 <li>A previous stage ID should be from a row ABOVE the row currently being filled in. 
 
-<li>Multiple stage ID’s should be separated by a comma ONLY. 
+<li>Multiple stage ID’s should be separated by a comma ONLY.
+
+<li>The FINAL stage ID should read 'EOM'. This signals the end of a programme.  
 </li>
 </ul>
    </td>
