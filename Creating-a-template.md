@@ -1,16 +1,23 @@
-# Building a template 
+# Creating a template 
 
 ### Purpose 
 
-Templates are used to deliver content outside of an inbox message to a user. This content is delivered within the app but within its own screen. Each template could be one - or several - pages long. Templates can deliver questionnaires (with multiple methods of response including numerically, as text and through categorisation) or rich content from contentful (including images, video and audio). Templates make content "beautiful" away from chat. 
+Templates are a way to:
+- capture information
+- deliver content
+- engage participants in behaviour change techniques 
 
-**The delivery of content is demonstrated below:**
+Templates open their own screen within the app. Templates may have 1 or more pages. Templates can deliver:
+* questionnaires (with multiple methods of response including numerically, as text and through categorisation) or 
+* rich content including formatted text, images, video and audio
+
+**The delivery of templates is demonstrated below:**
 
 ![Content Delivery](https://github.com/artilectnz/documentation/blob/main/Content%20Delivery.png)
 
 Here you can see how both rich text (inclusive of bolding) and a question can be delivered through a template. This is the user experience. Templates are built to optimise the user experience.
 
-All templates appear to a user through both chat and on their 'Home' screen. 
+Templates can be directed to appear to a user through both chat and on their 'Home' screen. 
 
 ### **How can you build a template?** 
 
@@ -77,20 +84,6 @@ All templates you create will be found under this tab. You will have access to t
    </td>
   </tr>
 </table>
-
-
-### **Adding more tables**
-
-
-<table>
-  <tr>
-   <td>
-   </td>
-   <td>To add more templates you just need to repeat the steps above.
-   </td>
-  </tr>
-</table>
-
 
 ### **Using templates**
 
