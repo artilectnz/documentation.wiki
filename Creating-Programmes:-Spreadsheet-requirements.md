@@ -44,6 +44,9 @@ Requirements:
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20B%201.png)
+
    </td>
    <td><strong>Column B: prev_stage_id </strong>
 <p>
@@ -63,6 +66,9 @@ Requirements:
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20C.png)
+
    </td>
    <td><strong>Column C: condition</strong>
 <p>
@@ -128,6 +134,9 @@ Requirements
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20G.png)
+
    </td>
    <td><strong>Column G: content_text </strong>
 <p>
@@ -146,6 +155,9 @@ Tip: when determining how many words to include in this field - or whether to br
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20H.png)
+
    </td>
    <td><strong>Column H: content_type </strong>
 <p>
@@ -176,6 +188,9 @@ Both of these fields are not required.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20K.png)
+
    </td>
    <td><strong>Column K: external_reference </strong>
 <p>
@@ -188,6 +203,9 @@ This reference should be directly copy and pasted from the template/action plan/
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20L.png)
+
    </td>
    <td><strong>Column L: is_active </strong>
 <p>
