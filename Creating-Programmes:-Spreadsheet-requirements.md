@@ -142,6 +142,9 @@ Requirements
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Column%20F.png)
+
    </td>
    <td><strong>Column F: responses_offerred </strong>
    </td>
