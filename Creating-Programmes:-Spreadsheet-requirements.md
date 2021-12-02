@@ -65,8 +65,7 @@ Requirements:
 <li>A previous stage ID should be from a row ABOVE the row currently being filled in. 
 
 <li>Multiple stage ID’s should be separated by a comma ONLY.
-
-<li>The FINAL stage ID should read 'EOM'. This signals the end of a programme.  
+ 
 </li>
 </ul>
    </td>
@@ -132,6 +131,8 @@ Requirements
 <li>Row 1 should have the stage ID of 1
 
 <li>A stage ID should be a single number (or combination of a number and letter(s)) 
+
+<li>The FINAL stage ID should read 'EOM'. This signals the end of a programme. 
 
 <p>
 <em>Tip: we tend to go up in ‘10’s’ (i.e. 10,20,30…) so that if you want to edit/add in additional rows there are additional numbers to work with without having to add in several letters (this can become confusing)</em>
