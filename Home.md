@@ -15,7 +15,7 @@ Programmes
 * [Including templates, action plans or external links](https://github.com/artilectnz/documentation/wiki/Creating-Programmes:-Adding-in-action-plans,-templates-and-external-references)
 
 Conventions of a programme
-* [Conventions of a programme: Time delays](https://github.com/artilectnz/documentation/wiki/Convention-of-a-programme:-time-delays)
+* [Time delays](https://github.com/artilectnz/documentation/wiki/Convention-of-a-programme:-time-delays)
 
 Content Delivery 
 * [Creating a template of content](https://github.com/artilectnz/documentation/wiki/Creating-a-template)
