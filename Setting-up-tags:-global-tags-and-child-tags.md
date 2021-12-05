@@ -4,8 +4,6 @@ Tags are tool that can be used to group programmes and/or templates into categor
 
 ## **Creating and assigning global tags** 
 
-
-
 * Global tags are created by an administrator and can be saved to any template or programme. 
 * Global tags are viewable by administrators and coaches. Either user is able to add a tag to a template of a programme 
 * Multiple tags can be added to a template or programme 
