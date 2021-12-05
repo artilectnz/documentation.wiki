@@ -15,27 +15,39 @@ Tags are tool that can be used to group programmes and/or templates into categor
 <table>
   <tr>
    <td>
+
+![Portal](https://github.com/artilectnz/documentation/blob/main/Portal%20screenshot.png)
+
+![Config](https://github.com/artilectnz/documentation/blob/main/Platform%20config.png)
+
    </td>
-   <td>Login to the portal as an Admin. 
+   <td>Login to the portal as an Admin and ensure you are on the **'Portal Configuration'** (in the top right corner) 
 <p>
 Note: Only Admin’s are able to create GLOBAL tags (i.e. tags that can be seen and used by all). 
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags%20dashboard.png)
    </td>
    <td>On the tab bar click on ‘Tags’ 
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/global%20tags.png)
+
    </td>
    <td>Inside the ‘Tags’ tab click on the RED plus (+) button. 
    </td>
   </tr>
   <tr>
    <td>
-   </td>
+
+![](https://github.com/artilectnz/documentation/blob/main/global%20tags%20template.png)   
+</td>
    <td>Fill in the mandatory fields 
 <ul>
 
@@ -49,18 +61,27 @@ Add in an optional image or icon
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Making%20tags%20visible.png)
+
    </td>
    <td>Activate the tag by making it ‘Visible’ 
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Create%20button.png)
+
    </td>
    <td>Click ‘Create’ in the top right corner. 
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags%20dashboard.png)
+
    </td>
    <td>Your tag will now be viewable in the ‘Tags’ tab
    </td>
