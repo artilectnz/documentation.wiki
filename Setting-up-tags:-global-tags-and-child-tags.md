@@ -21,7 +21,7 @@ Tags are tool that can be used to group programmes and/or templates into categor
 ![Config](https://github.com/artilectnz/documentation/blob/main/Platform%20config.png)
 
    </td>
-   <td>Login to the portal as an Admin and ensure you are on the **'Portal Configuration'** (in the top right corner) 
+   <td>Login to the portal as an Admin and ensure you are on the 'Portal Configuration' (in the top right corner) 
 <p>
 Note: Only Admin’s are able to create GLOBAL tags (i.e. tags that can be seen and used by all). 
    </td>
