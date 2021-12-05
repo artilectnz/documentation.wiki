@@ -72,7 +72,7 @@ Add in an optional image or icon
 </table>
 
 
-**Adding a ‘Child’ tag **
+**Adding a ‘Child’ tag**
 
 You might want to add a ‘child’ tag to your global tag. This might occur if your global tag was a larger topic i.e. Movement and you wanted to create ‘sub-categories’ of this i.e. Walking and Swimming and Cycling. This process is outlined in the table below. 
 
@@ -119,7 +119,7 @@ Add optional icon/image
 </table>
 
 
-**Editing tags **
+**Editing tags**
 
 You might want to edit a tag. You can do this by clicking on the grey arrow next to the tag you would like to edit and then clicking ‘Edit’. 
 
