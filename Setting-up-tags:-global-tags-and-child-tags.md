@@ -97,18 +97,27 @@ You might want to add a ‘child’ tag to your global tag. This might occur if 
 <table>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Editing%20tags%20.png)
+
    </td>
    <td>Click on the grey arrow next to the tag you would like to add a ‘child’ to. 
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Close%20up%20of%20edit:add%20child%20tag.png)
+
    </td>
    <td>Click ‘add’ child
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Child%20tag%20template.png)
+
    </td>
    <td>Fill in the mandatory fields 
 <ul>
@@ -123,12 +132,18 @@ Add optional icon/image
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Making%20tags%20visible.png)
+
    </td>
    <td>Make the tag visible 
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Child%20tag%20template.png)
+
    </td>
    <td>Press ‘Create’ in the top right corner. 
    </td>
