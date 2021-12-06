@@ -155,10 +155,12 @@ Add optional icon/image
 
 You might want to edit a tag. You can do this by clicking on the grey arrow next to the tag you would like to edit and then clicking ‘Edit’. 
 
-
+![](https://github.com/artilectnz/documentation/blob/main/Editing%20tags%201.png)
 
 * You might want to change the icon 
 * You might want to change its name 
 * You might want to make this tag invisible (i.e. no longer showing to exist) 
 
 Once you have made the changes you would like make sure that you press ‘Save’ in the top right corner. 
+
+![](https://github.com/artilectnz/documentation/blob/main/Editing%20tags%202.png)
