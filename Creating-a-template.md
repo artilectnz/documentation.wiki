@@ -34,7 +34,9 @@ Templates can be directed to appear to a user through both chat and/or on their 
   <tr>
    <td>
 
-![](https://github.com/artilectnz/documentation/blob/main/New%20survey%20template.png)
+![](https://github.com/artilectnz/documentation/blob/main/blank%20survey%20template.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/button%20label%20text%20template.png)
 
    </td>
    <td>Fill in the <code>Title</code> and <code>Button label</code> blanks
