@@ -26,7 +26,7 @@ Conventions of a programme
 
 
 Setting up tags 
-- Introduction to tags 
+- [Introduction to tags](https://github.com/artilectnz/documentation/wiki/Introduction-to-tags) 
 - [Global tags and child tags](https://github.com/artilectnz/documentation/wiki/Setting-up-tags:-global-tags-and-child-tags)
 
 Managing Multi-Tenancy 
