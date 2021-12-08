@@ -96,7 +96,7 @@ All templates you create will be found under this tab. You will have access to t
   <tr>
    <td>
    </td>
-   <td>Templates are used to store all content and are formatted in a spreadsheet to deliver programs and interventions. To learn how to load templates into a specific program see the “Building a Program” document.
+   <td>Templates are used to store all content and are formatted in a spreadsheet to deliver programs and interventions. To learn how to load templates into a specific program take a look at how to deliver templates within a programme [here](https://github.com/artilectnz/documentation/wiki/Creating-Programmes:-Adding-in-action-plans,-templates-and-external-references) 
    </td>
   </tr>
 </table>
