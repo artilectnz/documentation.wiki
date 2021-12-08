@@ -36,6 +36,8 @@ Templates can be directed to appear to a user through both chat and/or on their 
 
 ![](https://github.com/artilectnz/documentation/blob/main/blank%20survey%20template.png)
 
+![](https://github.com/artilectnz/documentation/blob/main/add%20title%20to%20template.png)
+
 ![](https://github.com/artilectnz/documentation/blob/main/button%20label%20text%20template.png)
 
    </td>
