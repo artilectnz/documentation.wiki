@@ -217,6 +217,9 @@ Tags can be used to search or filter through templates and action plans.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-%20search.png)
+
    </td>
    <td>At the top of the tab you will see a field that shows ‘Filter by’ and allows you to select tags. 
 <p>
