@@ -137,6 +137,8 @@ Sometimes you might want to add/remove tags from an existing action plan or temp
   <tr>
    <td>
 
+![](https://github.com/artilectnz/documentation/blob/main/programme%20tags%20-%20template.png)
+
 ![](https://github.com/artilectnz/documentation/blob/main/Tags-Tag%20field.png)
 
    </td>
@@ -145,6 +147,11 @@ Sometimes you might want to add/remove tags from an existing action plan or temp
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/programme%20tags%20-%20global%20tag%20select.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Programme%20tag%20-%20tag%20preview%20assign.png)
+
    </td>
    <td>Adding Global tags 
 <ol>
@@ -161,6 +168,9 @@ Note: you can add as many tags as you like.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Programme%20tags%20-%20custom%20tag%20creation.png)
+
    </td>
    <td>Adding Custom tags 
 <ol>
