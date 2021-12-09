@@ -1,26 +1,29 @@
-**Purpose **
+## **Purpose**
 
 Why do we have tags? To group things together, which makes search, filtering and analytics easier. It also gives you freedom to use the platform and content in inventive ways.
 
 Tags are used to group programmes, templates and action plans. Tags make identifying content - and searching for - content from the portal easier. They allow you to create diverse programmes with unique content. 
 
-Tags can be ‘Global’ or not. 
 
-
+**Tags can be ‘Global’ or 'Custom'.** 
 
 * **Global tags**: these are universal and can be applied across all programmes and templates associated with a platform. All organisations are able to see and apply these tags to their templates, action plans and programmes. 
-* **Non-global tags:** are created within specific organisations and can only be applied to templates and/or programmes that are created inside of this organisation. These tags are only viewable by the organisation. 
+* **Custom (Non-global) tags:** are created within specific organisations and can only be applied to templates and/or programmes that are created inside of this organisation. These tags are only viewable by the organisation. 
 
-**Tags in action** 
+## **Tags in action** 
 
 Tags are: 
-
 
 
 1. Assigned to a template, action plan or programme 
 2. Searchable under templates (enabling “filtering”)
 
-**Assigning tags to a template/action plan** 
+![](https://github.com/artilectnz/documentation/blob/main/Tags-%20applies%20to%20template.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-%20search.png)
+
+
+## **Assigning tags to a template/action plan** 
 
 
 <table>
@@ -39,6 +42,8 @@ Tags are:
   </tr>
   <tr>
    <td>
+
+
    </td>
    <td><strong>Global tags</strong>
 <p>
@@ -89,7 +94,7 @@ Sometimes you might want to add/remove tags from an existing action plan or temp
 </table>
 
 
-**Assigning tags to a programme **
+## **Assigning tags to a programme**
 
 
 <table>
@@ -146,7 +151,7 @@ Note: you can create as many tags as you like.
 </table>
 
 
-**Using Tags to search or filter **
+## **Using Tags to search or filter**
 
 Tags can be used to search or filter through templates and action plans. 
 
