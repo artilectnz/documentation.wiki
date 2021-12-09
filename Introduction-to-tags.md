@@ -187,8 +187,11 @@ Note: you can create as many tags as you like.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/programme%20tags%20-%20template.png)
+
    </td>
-   <td>‘Create’ your programme in the top right corner. 
+   <td>‘Create’ (or 'Save') your programme in the top right corner. 
    </td>
   </tr>
 </table>
