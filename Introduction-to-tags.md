@@ -2,8 +2,14 @@
 
 Why do we have tags? To group things together, which makes search, filtering and analytics easier. It also gives you freedom to use the platform and content in inventive ways.
 
-Tags are used to group programmes, templates and action plans. Tags make identifying content - and searching for - content from the portal easier. They allow you to create diverse programmes with unique content. 
+Tags are used to group 'things' including... 
+* Programmes
+* Templates
+* Action plans 
+* Coaches 
+* Participants (patients/customers) 
 
+Tags make identifying content - and searching for - content from the portal easier. They allow you to create diverse programmes with unique content. 
 
 **Tags can be ‘Global’ or 'Custom'.** 
 
