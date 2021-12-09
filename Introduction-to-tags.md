@@ -224,8 +224,6 @@ Tags can be used to search or filter through templates and action plans.
 
 ![](https://github.com/artilectnz/documentation/blob/main/filtering%20tags%20-%20selection.png)
 
-![](https://github.com/artilectnz/documentation/blob/main/Filtering%20tags%20-%20preview.png)
-
    </td>
    <td>At the top of the tab you will see a field that shows ‘Filter by’ and allows you to select tags. 
 <p>
@@ -236,6 +234,9 @@ Select the tag you would like to filter by.
   </tr>
   <tr>
    <td>
+
+(![](https://github.com/artilectnz/documentation/blob/main/Filtering%20tags%20-%20preview.png)
+
    </td>
    <td>All (and only) templates with the selected tag will be displayed. 
    </td>
