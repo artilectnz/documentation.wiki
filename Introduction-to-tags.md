@@ -136,6 +136,9 @@ Sometimes you might want to add/remove tags from an existing action plan or temp
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-Tag%20field.png)
+
    </td>
    <td>Scroll to the ‘Tags’ field 
    </td>
