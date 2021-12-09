@@ -235,7 +235,7 @@ Select the tag you would like to filter by.
   <tr>
    <td>
 
-(![](https://github.com/artilectnz/documentation/blob/main/Filtering%20tags%20-%20preview.png)
+![](https://github.com/artilectnz/documentation/blob/main/Filtering%20tags%20-%20preview.png)
 
    </td>
    <td>All (and only) templates with the selected tag will be displayed. 
