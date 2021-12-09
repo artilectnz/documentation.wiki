@@ -33,9 +33,14 @@ Tags are:
    <td>Create your template/action plan as per 
 <ul>
 
-<li>Template: https://github.com/artilectnz/documentation/wiki/Creating-a-template
+<li>
 
-<li>Action plan: https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates
+[Template](https://github.com/artilectnz/documentation/wiki/Creating-a-template)
+
+<li>
+
+[Action Plan](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates)
+
 </li>
 </ul>
    </td>
@@ -43,6 +48,13 @@ Tags are:
   <tr>
    <td>
 
+![](https://github.com/artilectnz/documentation/blob/main/Tags-Blank%20template%20.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-Tag%20field.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-select%20global%20tag.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-Apply%20multiple%20tags.png)
 
    </td>
    <td><strong>Global tags</strong>
@@ -58,6 +70,13 @@ Note: Several tags can be added to the same template/action plan.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-Blank%20template%20.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-Tag%20field.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-Type%20custom%20tag.png)
+
    </td>
    <td><strong>Custom tags (Non-global)</strong>
 <p>
@@ -72,6 +91,17 @@ Note: this tag will only be ‘seen’ by a single organisation and can only be 
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-%20Edit%20tags.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-%20adding%20on%20edit.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-%20applies%20to%20template.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-%20remove%20tags.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Tags-%20save%20on%20removal.png)
+
    </td>
    <td><strong>Adding/removing tags from an existing action plan/template </strong>
 <p>
