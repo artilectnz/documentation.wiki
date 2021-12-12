@@ -13,15 +13,15 @@ Tags make identifying content - and searching for - content from the portal easi
 
 **Tags can be ‘Global’ or 'Custom'.** 
 
-* **Global tags**: these are universal and can be applied across all programmes and templates associated with a platform. All organisations are able to see and apply these tags to their templates, action plans and programmes. 
-* **Custom (Non-global) tags:** are created within specific organisations and can only be applied to templates and/or programmes that are created inside of this organisation. These tags are only viewable by the organisation. 
+* **Global tags**: these are universal and can be applied across an entire platform. All organisations can see and apply these tags to their templates, action plans and programmes. 
+* **Custom (Non-global) tags:** are created within specific organisations (or groups) and can only be applied to 'things' (i.e. programmes, template, coaches, participants) that are inside of this organisation. These tags are also only visible by the organisation. 
 
 ## **Tags in action** 
 
 Tags are: 
 
 
-1. Assigned to a template, action plan or programme 
+1. Assigned to 'something' i.e. a template, action plan, programme, participant or coach
 2. Searchable under templates (enabling “filtering”)
 
 ![](https://github.com/artilectnz/documentation/blob/main/Tags-%20applies%20to%20template.png)
@@ -200,6 +200,25 @@ Note: you can create as many tags as you like.
    <td>‘Create’ (or 'Save') your programme in the top right corner. 
    </td>
   </tr>
+</table>
+
+## **Assigning tags to a coach/participant** 
+
+<table>
+  <tr>
+   <td>
+   </td>
+   <td>
+Coach 
+</td>
+</tr>
+  <tr>
+   <td>
+</td>
+<td> 
+Participant (patient) 
+</td>
+</tr>
 </table>
 
 
