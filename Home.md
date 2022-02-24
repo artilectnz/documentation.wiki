@@ -14,6 +14,7 @@ Content Delivery
 * [Creating Content in Contentful](https://github.com/artilectnz/documentation/wiki/Creating-Content-in-Contentful)
 * [Importing Media into Contentful](https://github.com/artilectnz/documentation/wiki/Importing-Media-into-Contentful)
 * [Contentful Cheat Sheet](https://github.com/artilectnz/documentation/wiki/Contentful-'Cheat-Sheet')
+* [External Content](https://github.com/artilectnz/documentation/wiki/Delivering-external-content)
 
 Programmes 
 * [Introduction to building a programme](https://github.com/artilectnz/documentation/wiki/Creating-Programmes:-Introduction)
