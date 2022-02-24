@@ -16,6 +16,9 @@ Delivering external content is simple and adaptable. You can choose to
 <table>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/External%20links%20choose%20external%20link.png)
+
    </td>
    <td>
 Navigate to the <strong>Templates</strong> tab on the Pukeko portal. 
@@ -25,6 +28,11 @@ Click on <strong>add template</strong> and choose <strong>external link </strong
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/External%20links%20blank%20template.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/External%20links%20Matt%20Walker%20example.png)
+
    </td>
    <td><strong>Fill in the * fields.</strong> 
 <p>
@@ -55,6 +63,9 @@ For more information on tags please see <a href="https://github.com/artilectnz/d
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/External%20links%20Matt%20Walker%20example.png)
+
    </td>
    <td>Choosing the display of your external content 
 <p>
@@ -72,21 +83,27 @@ You are able to choose how your external content is delivered to a user.
 <p>
 Once you have decided which modes(s) you would like to use to deliver your external content please check the relevant boxes. 
 <p>
-The Matt Walker example to the right shows a piece of content that is set to be delivered to a user's home screen and saved to their content library only. 
+The Matt Walker example to the left shows a piece of content that is set to be delivered to a user's home screen and saved to their content library only. 
 </li>
 </ol>
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/External%20link%20exampl%20fill%20in%20.png)
+
    </td>
    <td>Once you have filled all relevant fields click ‘Create’ in the top right hand corner. 
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/External%20links%20tabs%20template.png)
+
    </td>
-   <td>You will now be able to<strong> find your external link template underneath the templates tab on the Pukeko Porta</strong>l with all of your other action plan and survey templates. 
+   <td>You will now be able to<strong> find your external link template underneath the templates tab on the Pukeko Portal with all of your other action plan and survey templates. 
    </td>
   </tr>
 </table>
