@@ -51,10 +51,14 @@ You can see an example of a populated External Link to the left.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/External%20links%20make%20tag.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/External%20links%20choose%20tags.png)
    </td>
    <td><strong>Tags</strong>
 <p>
-If you would like to ‘tag’ your external link (such as to a specific programme or use case) you can do this here also. 
+If you would like to ‘tag’ your external link (such as to a specific programme or use case) you can do this here also. You can either **create a custom tag** or **choose a global tag** (or a combination of both). You can add as many (or little) tags as you like. 
 <p>
 If you would like to do this please fill in the ‘tags’ field. 
 <p>
