@@ -71,7 +71,7 @@ For more information on tags please see <a href="https://github.com/artilectnz/d
 ![](https://github.com/artilectnz/documentation/blob/main/External%20links%20Matt%20Walker%20example.png)
 
    </td>
-   <td>Choosing the display of your external content 
+   <td><strong>Choosing the display of your external content</strong> 
 <p>
 You are able to choose how your external content is delivered to a user. 
 <ol>
@@ -98,7 +98,7 @@ The Matt Walker example to the left shows a piece of content that is set to be d
 ![](https://github.com/artilectnz/documentation/blob/main/External%20link%20exampl%20fill%20in%20.png)
 
    </td>
-   <td>Once you have filled all relevant fields click ‘Create’ in the top right hand corner. 
+   <td>Once you have filled all relevant fields click <strong>‘Create’</strong> in the top right hand corner. 
    </td>
   </tr>
   <tr>
