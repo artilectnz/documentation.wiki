@@ -1,123 +1,275 @@
-# Introduction
+# **Introduction**
 
-The purpose of an action plan template is to simplify the workflow so that participants can create their own action plans. Configurators can pre-populate certain fields that are required to build an action plan, allowing the participant to fill in the blanks. By doing so, the number of questions that are presented to the participant can be reduced, thus enhancing user experience while providing a sense of ownership to participants.
+The purpose of an action plan is to enable providers to deliver proactive care to their people in many ways including:
 
-All action plans created from the template will be associated to the `self-directed` episode of care. This special episode is created by the system when a participant creates their own action plans.
+* Facilitating sustainable behaviour change 
+* Setting reminders 
+* Intervening when a person needs it most 
+* Supporting healthy habits 
+* Collaborating with a user to meet their needs
 
+A configurer can pre-define certain fields that are required to build an action or they can enable a user to do this themselves. In this way an action plan can be as structured/directional or up to user discretion as desired. 
 
-# How to build an Action Plan Template 
+Predefined answers can play to a provider's advantage where they are able to give a user a sense of ownership in their behaviours whilst supporting the direction of an action toward achieving the provider’s objective. This enhances the user experience and overall success of delivering care. 
 
-## Creating the template
+All action plans are created in a template and linked to a programme of care.  
 
-<table>
-  <tr>
-   <td>
-
-![Image 1](https://github.com/artilectnz/documentation/blob/main/image-20210326-021152.png)
-
-   </td>
-   <td>On the Portal, go to the <code>Templates</code> tab, click <code>Add template</code>, and select <code>Action plan</code>.
-   </td>
-  </tr>
-</table>
-
-
-## **Fill in the blanks accordingly**
+## **Creating an action plan template**
 
 
 <table>
   <tr>
    <td>
-
-![Predefined fields](https://github.com/artilectnz/documentation/blob/main/image-20210125-222146.png)
-
    </td>
-   <td><strong>Pre-defined fields </strong>
-<p>
-Pre-defined fields are fields in an action plan that are configured by an admin or a configurator. When building an action plan, the system will combine these settings and the user-provided values to create an action plan.
-<p>
-Much of the fields here are similar to what you can experience in the patient dashboard. Some exceptions include <code>Duration</code> and <code>Target</code> values which will be answered by the users.
-<p>
-<strong>Days per week, Times per day</strong>
-<p>
-These 2 fields are unique in the sense that if they are left unselected in the template builder, they will be converted into questions within User-defined fields. Likewise, if they are selected, the users wouldn’t see the relevant question(s) and the action plan builder will respect the selection made by the configurator.
-   </td>
-  </tr>
-  <tr>
-   <td>
-
-![User Defined](https://github.com/artilectnz/documentation/blob/main/image-20210326-021316.png)
-
-   </td>
-   <td>User defined fields 
-<p>
-User-defined fields are questions that will be presented to the users in the form of a questionnaire. Practically, they behave exactly like any other questions, which means you can make modifications such as changing their response control type, or embedding Contentful entries.
-<p>
-However, because the value of these fields will be used to build an action plan, we need to impose certain restrictions. The details can be found in the walkthrough of each fields below.
-<p>
-<strong>Goal</strong>
-<p>
-<em>Allowed answer types: string, category</em>
-<p>
-The action plan builder will create a new goal based on the response to this question. The action plan will then be linked to the newly created goal.
-<p>
-<strong>Duration</strong>
-<p>
-<em>Allowed answer types: numeric, numeric-range</em>
-<p>
-This field captures the duration of the action plan.
-<p>
-The <code>Unit</code> field is required as its value will be rendered in the mobile app, and will be used by the system to calculate the end date of the action plan.
-<p>
-<strong>Target</strong>
-<p>
-<em>Allowed answer types: numeric, numeric-range</em>
-<p>
-This field captures the target value of the action plan.
-<p>
-The <code>Unit</code> field is recommended as its value will be rendered in the mobile app which can provide a better user experience.
-<p>
-<strong>Days per week</strong>
-<p>
-<em>Allowed answer type: category</em>
-<p>
-This fields captures the scheduled day(s) of the action plan.
-<p>
-Default options are Monday to Sunday.
-<p>
-Note: This question will be hidden if it is selected in the <code>Pre-defined fields</code>.
-<p>
-By modifying the <code>Maximum number of selection</code> field, you will be able to restrict the number of options the user can select. Default to 7.
-<p>
-For example, if you select 4, the user can select any number of options between 1 and 4 inclusive.
-<p>
-At the time of writing, the default options are hard-coded in the system. Any additional options will be ignored by the system. 
-<p>
-<strong>Times per day</strong>
-<p>
-<em>Allowed answer type: category</em>
-<p>
-This field captures the scheduled time(s) of the day of the action plan.
-<p>
-Default options are:
+   <td>On the portal choose the templates tab. 
 <ul>
 
-<li>Morning (0700)
+<li>Click on Add template.
 
-<li>Lunch (1200)
-
-<li>Afternoon (1500)
-
-<li>Evening (1800)
-
-<p>
-Note: This question will be hidden if it is selected in the <code>Pre-defined fields</code>.
-<p>
-At the time of writing, the default options and their respective time are hard-coded in the system. Any additional options will be ignored by the system.
+<li>Select Action Plan.
 </li>
 </ul>
    </td>
   </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Configuration Part 1 - Formatting</strong>
+<p>
+<strong>Fill in the compulsory fields</strong> as demonstrated by a <strong>*</strong> and any additional field you would like to configure (i.e start and end button). 
+<p>
+<strong>Title:</strong> What is the title/purpose of your action plan? 
+<p>
+<strong>Start/End button:</strong> What do you want your users to read? 
+<p>
+<strong>Other: </strong>
+<p>
+<strong>Description</strong>: additional information about the purpose of your action plan. 
+<p>
+<strong>Licence holder: </strong>who owns this (generally left blank). 
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Configuration Part 2 - Display </strong>
+<p>
+How do you want your user to view their action plan? 
+<ul>
+
+<li>Show in Home Screen 
+
+<li>Show in content chat screen 
+
+<li>Show in both chat and Home Screen 
+
+<p>
+Note to <strong>switch off:</strong> 
+<ul>
+
+<li>Review in content library 
+
+<li>Allow for repeat after completion 
+
+<p>
+<strong>Home Screen</strong> <strong>only</strong> 
+<p>
+You may want to use this to enable a user to set up an action or reminder separate from messages related to their programme of care. 
+<p>
+<strong>Chat screen (Inbox)</strong>
+<p>
+You may want to use this to enable a user to set up their action/reminder within their programme of care. This might be useful when the action relates directly to a previous message or piece of content. 
+<p>
+<strong>Homescreen and Chat screen </strong>
+<p>
+You may want a user to be able to create their action or reminder from either their inbox or their home screen. To enable both options you must choose both home and chat screen. This optomises a users likelihood of seeing - and creating - the desired action. 
+</li>
+</ul>
+</li>
+</ul>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Configuration Part 3: Tags </strong>
+<p>
+You might want to tag your action plan: 
+<ol>
+
+<li>To make searching easier 
+
+<li>To group the template with other templates (i.e. related to a single topic or case) 
+
+<p>
+For a full introduction to tags read <a href="https://github.com/artilectnz/documentation/wiki/Introduction-to-tags">here</a>. 
+<p>
+You may want to add a single tag, multiple tags or no tags at all. 
+</li>
+</ol>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Populating an action plan</strong>
+<p>
+Now you have configured the layout of an action plan you are ready to populate it. 
+<p>
+This is where you will decide how much discretion to an action/reminder a user might need. 
+<p>
+For a <strong>simple/generic action</strong> such as walking 10,000 steps or taking a supplement/medication there is little need for user input and therefore, more pre-populated fields. 
+<p>
+In contrast, an action/reminder that is <strong>personalised</strong> to a user might be better to only populate compulsory fields - as marked with a <strong>*</strong>. 
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Populating an action plan: Pre-defined fields </strong>
+<p>
+These fields are those that are default for all users. This means that a user will not see a question associated. 
+<p>
+You <strong>must</strong> populate fields associated with a <strong>*</strong> 
+<p>
+You <strong>may choose</strong> whether or not to populate other fields or allow a user to make a choice. 
+<p>
+<strong>For example</strong>: if you populate the timeframe to be 3 weeks then a user will not be asked how long they would like to measure their action for. 
+<p>
+The columns below will look at each field in greater detail. 
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Field 1: Health Areas </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Field 2: Action Type</strong> 
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Field 3: Action Plan Name </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Field 4: Frequency </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Field 5: Measurement Type</strong>
+<p>
+<strong>Field 6: Measurement Unit </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Field 7: Duration </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Field 8: Target </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Field 9: Times per week </strong>
+<p>
+<strong>Field 10: Times per day </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Field 11: Goal Name </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td><strong>Creating your action plan </strong>
+<p>
+Once you have populated your action plan you need to create it. 
+<p>
+To do this you simply click ‘create’ in the top right corner. 
+<p>
+Your action plan will now be saved under the templates tab. 
+<p>
+You can search for your template via tags in the search bar at the top of the templates tab. 
+   </td>
+  </tr>
 </table>
 
- 
+
+### **User-Defined Fields**
+
+Any of the fields above (other than those marked with a *) can be left to be defined by a user. 
+
+A user should be asked a question that enables them to answer the defined field. For example for the field time of day you could fill the question field with what time(s) of the day would you like to take your supplement? 
+
+*insert image*
+
+**Note**: For each field that is pre-defined that associated user defined field will be removed. You can see this in the example below where filling in a sample goal name removed the user-defined ability to populate their goal. 
+
+*insert image* 
+
+## **Editing an action plan template**
+
+You can edit your action plan template at any time. 
+
+
+<table>
+  <tr>
+   <td>
+   </td>
+   <td>Click on the templates tab and search for your template by either”
+<ol>
+
+<li>Scrolling to find it 
+
+<li>Searching by tag 
+</li>
+</ol>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Click ‘edit’ on your action plan 
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Make any changes you would like e.g…
+<ol>
+
+<li>Change parameters
+
+<li>Change timing or frequency 
+
+<li>Change pre-defined vs user defined fields  
+</li>
+</ol>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>Save your template by clicking the red ‘save’ button in the top right corner. 
+   </td>
+  </tr>
+</table>
