@@ -111,7 +111,9 @@ Note: keep each template to a single (or part of) a topic. Each template should 
    </td>
    <td>Once you have created your template you will be able to access it under the <code>Templates</code> tab.
 <p>
-All templates you create will be found under this tab. You will have access to the full list of these (in alphabetical order).
+All templates you create will be found under this tab. You will have access to the full list - in alphabetical order. 
+
+You can search for specific templates under the <code>filter by</code> bar. This where using <code>tags</code> is useful. 
    </td>
   </tr>
 </table>
@@ -137,18 +139,20 @@ Templates are used to store all content and are formatted in a spreadsheet to de
 
 <table>
   <tr>
-   <td colspan="2" >When you view a template you can see contents in a collapsed view or expand to see a preview.
+   <td colspan="2" ><strong>When you view a template you can see contents in a <code>collapsed</code> or <code>expanded</code> view.</strong> 
+
+An expanded view enables you to preview content. 
    </td>
   </tr>
   <tr>
    <td>
 
-![Collapsed view](https://github.com/artilectnz/documentation/blob/main/Collapsed%20view.png)
+![](https://github.com/artilectnz/documentation/blob/main/Content%20compressed.png)
 
    </td>
    <td><strong>Collapsed view</strong>
 <p>
-In the collapsed view you can see
+In the <strong>collapsed</strong> view you can see
 <ul>
 
 <li>How many “pages” are in the template
@@ -161,17 +165,17 @@ In the collapsed view you can see
    </td>
   </tr>
   <tr>
-   <td>This is an example of what expanded content looks like.
+   <td>This is an example of what <strong>expanded content</strong> looks like.
 
-![Expanded content](https://github.com/artilectnz/documentation/blob/main/Expanded%20content.png)
+![](https://github.com/artilectnz/documentation/blob/main/Content%20expanded.png)
 
 <p>
-This is an example of what an expanded question looks like. 
+This is an example of what an <strong>expanded question</strong> looks like. 
 
 ![Expanded Question](https://github.com/artilectnz/documentation/blob/main/Expanded%20Question.png)
 
 <p>
-Note: to minimise content you just need to uncheck <code>Expand all</code>.
+<strong>Note:</strong> to minimise content you just need to uncheck <code>Expand all</code>.
 
 ![Expand all](https://github.com/artilectnz/documentation/blob/main/Expand%20all%20button.png)
 
