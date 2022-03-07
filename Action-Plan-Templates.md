@@ -1,14 +1,13 @@
 # **Introduction**
 
-The purpose of an action plan is to enable providers to deliver proactive care to their people in many ways including:
+Action planning is a proven behaviour change strategy. It involves a participant and/or a coach agreeing on a plan, and then committing to actions to realise that plan. The Pukeko Platform supports action planning, whether setup by a coach, or by a participant. This section covers how configurers can setup action plans programmatically - i.e. allowing participants to build their own action plans, thereby:
 
 * Facilitating sustainable behaviour change 
-* Setting reminders 
+* Setting reminders for the actions 
 * Intervening when a person needs it most 
 * Supporting healthy habits 
-* Collaborating with a user to meet their needs
 
-A configurer can pre-define certain fields that are required to build an action or they can enable a user to do this themselves. In this way an action plan can be as structured/directional or up to user discretion as desired. 
+A configurer can shape the experience of a participant that wants to build an action plan. They do so by pre-defining fields that are required to build an action plan, while choosing which fields the participant populates to make the action plan their own. In this way an action plan can be as structured/directional or up to user discretion as desired. 
 
 Predefined answers can play to a provider's advantage where they are able to give a user a sense of ownership in their behaviours whilst supporting the direction of an action toward achieving the provider’s objective. This enhances the user experience and overall success of delivering care. 
 
