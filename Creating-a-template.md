@@ -25,7 +25,7 @@ Templates can be directed to appear to a user through both chat and/or on their 
   <tr>
    <td>
 
-![](https://github.com/artilectnz/documentation/blob/main/Create%20a%20survey.png)
+![](https://github.com/artilectnz/documentation/blob/main/Templates%20tab.png)
 
    </td>
    <td>On the portal go to the <code>Templates</code> tab, click <code>Add template</code>, and select <code>Survey</code>
@@ -34,16 +34,43 @@ Templates can be directed to appear to a user through both chat and/or on their 
   <tr>
    <td>
 
-![](https://github.com/artilectnz/documentation/blob/main/blank%20survey%20template.png)
+![](https://github.com/artilectnz/documentation/blob/main/Templates%20add%20content.png)
 
-![](https://github.com/artilectnz/documentation/blob/main/add%20title%20to%20template.png)
+![](https://github.com/artilectnz/documentation/blob/main/Templates%20example%20template.png)
 
-![](https://github.com/artilectnz/documentation/blob/main/button%20label%20text%20template.png)
+![](https://github.com/artilectnz/documentation/blob/main/Templates%20choose%20view.png)
 
    </td>
-   <td>Fill in the <code>Title</code> and <code>Button label</code> blanks
-   </td>
+   <td>
+<strong>Format your template</strong>
+
+Fill in the <code>Title</code> and <code>Button label</code> blanks
+
+<strong>Select how a you would like a user to view your content</strong>
+* Homescreen
+* Chat screen (Inbox) 
+* Both? 
+
+<strong>Would you like your user to be able to review this content in their content library?</strong> If yes - select this also. 
+    </td>
   </tr>
+  <tr>
+   <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Templates%20tag.png)
+
+</td>
+   <td>
+<strong>Tagging your content (optional)</strong>
+
+You might like to add a tag to your content 
+* Make your content easily searchable 
+* Group content 
+
+For an introduction to tags you can read [here](https://github.com/artilectnz/documentation/wiki/Introduction-to-tags). 
+</td>
+</td>
+
   <tr>
    <td>
 
@@ -79,7 +106,7 @@ Note: keep each template to a single (or part of) a topic. Each template should 
   <tr>
    <td>
 
-![Template list](https://github.com/artilectnz/documentation/blob/main/Template%20list.png)
+![](https://github.com/artilectnz/documentation/blob/main/Templates%20overview.png)
 
    </td>
    <td>Once you have created your template you will be able to access it under the <code>Templates</code> tab.
