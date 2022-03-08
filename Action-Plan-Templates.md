@@ -19,8 +19,11 @@ All action plans are created in a template and linked to a programme of care.
 <table>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20create.png)
+
    </td>
-   <td>On the portal choose the templates tab. 
+   <td>On the portal choose the <strong>templates</strong> tab. 
 <ul>
 
 <li>Click on Add template.
@@ -32,6 +35,8 @@ All action plans are created in a template and linked to a programme of care.
   </tr>
   <tr>
    <td>
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20blank.png)
+
    </td>
    <td><strong>Configuration Part 1 - Formatting</strong>
 <p>
@@ -50,6 +55,9 @@ All action plans are created in a template and linked to a programme of care.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20blank.png)
+
    </td>
    <td><strong>Configuration Part 2 - Display </strong>
 <p>
@@ -90,6 +98,9 @@ You may want a user to be able to create their action or reminder from either th
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20blank.png)
+
    </td>
    <td><strong>Configuration Part 3: Tags </strong>
 <p>
@@ -124,6 +135,9 @@ In contrast, an action/reminder that is <strong>personalised</strong> to a user 
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20blank%20predefined.png)
+
    </td>
    <td><strong>Populating an action plan: Pre-defined fields </strong>
 <p>
@@ -140,30 +154,47 @@ The columns below will look at each field in greater detail.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20health%20area.png)
+
    </td>
    <td><strong>Field 1: Health Areas </strong>
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20action%20type.png)
+
    </td>
    <td><strong>Field 2: Action Type</strong> 
    </td>
   </tr>
   <tr>
    <td>
+
    </td>
    <td><strong>Field 3: Action Plan Name </strong>
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20frequency%201.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20frequency%202.png)
+
    </td>
    <td><strong>Field 4: Frequency </strong>
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20measurement%20type.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20measurement%20type%202.png)
+
    </td>
    <td><strong>Field 5: Measurement Type</strong>
 <p>
@@ -172,12 +203,16 @@ The columns below will look at each field in greater detail.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20duration%20.png)
+
    </td>
    <td><strong>Field 7: Duration </strong>
    </td>
   </tr>
   <tr>
    <td>
+
    </td>
    <td><strong>Field 8: Target </strong>
    </td>
@@ -192,6 +227,9 @@ The columns below will look at each field in greater detail.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20goal%20name%20.png)
+
    </td>
    <td><strong>Field 11: Goal Name </strong>
    </td>
@@ -219,11 +257,11 @@ Any of the fields above (other than those marked with a *) can be left to be def
 
 A user should be asked a question that enables them to answer the defined field. For example for the field time of day you could fill the question field with what time(s) of the day would you like to take your supplement? 
 
-*insert image*
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20user%20defined.png)
 
 **Note**: For each field that is pre-defined that associated user defined field will be removed. You can see this in the example below where filling in a sample goal name removed the user-defined ability to populate their goal. 
 
-*insert image* 
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20fill%20in%20goal%20.png) 
 
 ## **Editing an action plan template**
 
