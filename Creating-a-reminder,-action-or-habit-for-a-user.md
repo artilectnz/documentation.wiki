@@ -1,6 +1,8 @@
 # **Introduction**
 
-Action planning is a proven behaviour change strategy. It involves a participant and/or a coach agreeing on a plan, and then committing to actions to realise that plan. The Pukeko Platform supports action planning, whether setup by a coach, or by a participant. This section covers how configurers can setup action plans programmatically - i.e. allowing participants to build their own action plans, thereby:
+Action planning is a proven behaviour change strategy. It involves a participant and/or a coach agreeing on a plan, and then committing to actions to realise that plan. An action plan enables a provider to create a reminder, action or direct healthful behaviours to their people. 
+
+The Pukeko Platform supports action planning, whether setup by a coach, or by a participant. This section covers how configurers can setup action plans programmatically - i.e. allowing participants to build their own action plans, thereby:
 
 * Facilitating sustainable behaviour change 
 * Setting reminders for the actions 
