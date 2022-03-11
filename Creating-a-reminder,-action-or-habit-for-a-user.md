@@ -37,6 +37,7 @@ All action plans are created in a template and linked to a programme of care.
   </tr>
   <tr>
    <td>
+
 ![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20blank.png)
 
    </td>
@@ -175,6 +176,10 @@ The columns below will look at each field in greater detail.
   <tr>
    <td>
 
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20name.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20name%202.png)
+
    </td>
    <td><strong>Field 3: Action Plan Name </strong>
    </td>
@@ -238,6 +243,9 @@ The columns below will look at each field in greater detail.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20create.png)
+
    </td>
    <td><strong>Creating your action plan </strong>
 <p>
