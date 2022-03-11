@@ -221,12 +221,22 @@ The columns below will look at each field in greater detail.
   <tr>
    <td>
 
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20target%20value.png)
+
    </td>
    <td><strong>Field 8: Target </strong>
+
+If you select a <strong>Numeric</strong> measurement type you will be prompted to define a target value for a user. Your target will depend on what you are wishing to measure. 
+
+If you do not have a target value you can opt to leave this to a user to define for themselves by leaving it as a user-defined field.  
+
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20time%20of%20day%20days%20per%20week.png)
+
    </td>
    <td><strong>Field 9: Times per week </strong>
 <p>
