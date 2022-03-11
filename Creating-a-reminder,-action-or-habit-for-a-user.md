@@ -17,6 +17,7 @@ All action plans are created in a template and linked to a programme of care.
 
 ## **Creating an action plan template**
 
+Creating an action plan enable you to create a reminder, notification, or tracker for your user. Essentially an action plan acts as a fundamental behaviour change and habit building tool. 
 
 <table>
   <tr>
