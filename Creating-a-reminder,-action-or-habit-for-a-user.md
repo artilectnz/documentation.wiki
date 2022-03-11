@@ -255,7 +255,7 @@ If you do not have a target value you can opt to leave this to a user to define 
   <tr>
    <td>
 
-![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20create.png)
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20blank.png)
 
    </td>
    <td><strong>Creating your action plan </strong>
