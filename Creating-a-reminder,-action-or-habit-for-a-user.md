@@ -163,6 +163,9 @@ The columns below will look at each field in greater detail.
 
    </td>
    <td><strong>Field 1: Health Areas </strong>
+
+Select a 'health area' that your action focuses on. Note: if your area is no specific define it under 'General Health and Wellness' 
+
    </td>
   </tr>
   <tr>
@@ -172,6 +175,11 @@ The columns below will look at each field in greater detail.
 
    </td>
    <td><strong>Field 2: Action Type</strong> 
+
+Your action type can be pre-selected from the pre-defined drop down list or you can 'create' your own. 
+
+An action type refers more specifically to the purpose of the action, reminder, tracker or habit you are creating for your user. 
+
    </td>
   </tr>
   <tr>
@@ -183,6 +191,9 @@ The columns below will look at each field in greater detail.
 
    </td>
    <td><strong>Field 3: Action Plan Name </strong>
+
+The action plan name is what will appear on a users homescreen. This should speak to the purpose of the action and resonate with a user each time they receive a notification related to the the plan created. 
+
    </td>
   </tr>
   <tr>
@@ -194,6 +205,12 @@ The columns below will look at each field in greater detail.
 
    </td>
    <td><strong>Field 4: Frequency </strong>
+
+You can create a <strong>one-off</strong> or <strong>recurring</strong> action.
+
+<strong>One-off:</strong> a user will get reminder once only about the action they have created on the defined day/time. 
+<strong>Recurring:</strong> a user will get reminded for a specified time period on the days/times defined (either pre-defined by you or them).  
+
    </td>
   </tr>
   <tr>
@@ -207,6 +224,24 @@ The columns below will look at each field in greater detail.
    <td><strong>Field 5: Measurement Type</strong>
 <p>
 <strong>Field 6: Measurement Unit </strong>
+
+You can select from three measurement types 
+1. Yes/No
+2. Numeric 
+3. Numeric with minimum and maximum 
+
+Yes/No 
+* Best when you want to give your users two options i.e. yes/no or taken/missed 
+* You can populate the text to suit your options (i.e. it does not have to read yes or no)
+* Options should however, be opposing i.e. a supplement could be taken or missed, a person could have achieved 7 hours of sleep or not (achieved, not today) 
+
+Numeric
+* Best suited when a user is aiming for a specific value 
+* This could apply to something such as Water consumption (2L per day) or sleep (7 hours per night) 
+
+Numeric with min/max 
+* Best suited when there is specific target range i.e. walking 10,000 steps per day - you might set a minimum at 0 and max. at 30,000 (i.e. keeping the goal realistic to your audience and their lifestyle). 
+
    </td>
   </tr>
   <tr>
@@ -216,6 +251,16 @@ The columns below will look at each field in greater detail.
 
    </td>
    <td><strong>Field 7: Duration </strong>
+
+You can define how long a user might measure/track this habit or goal for. 
+
+You can define this in 
+* Days (d) 
+* Weeks (w)
+* Months (m) 
+
+The maximum for this field is 6 months (6m). 
+
    </td>
   </tr>
   <tr>
@@ -241,6 +286,11 @@ If you do not have a target value you can opt to leave this to a user to define 
    <td><strong>Field 9: Times per week </strong>
 <p>
 <strong>Field 10: Times per day </strong>
+
+You might pre-define when and how often a user get notified about, or is expected to engage in, a certain behaviour/habit. 
+
+Equally you might find it better to allow this to the discretion of a user, enabling them to adopt the behaviour in a way that is going to best suit their lifestyle and needs. 
+
    </td>
   </tr>
   <tr>
@@ -250,6 +300,9 @@ If you do not have a target value you can opt to leave this to a user to define 
 
    </td>
    <td><strong>Field 11: Goal Name </strong>
+
+Similar to the action name this refers to the broader purpose of the reminder/action/habit. 
+
    </td>
   </tr>
   <tr>
