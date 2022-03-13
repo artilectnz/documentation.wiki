@@ -10,7 +10,7 @@ Coaches
 
 Content Delivery 
 * [Creating a template of content](https://github.com/artilectnz/documentation/wiki/Creating-a-template)
-* [Creating an Action Plan Templates](https://github.com/artilectnz/documentation/wiki/Action-Plan-Templates)
+* [Creating a reminder, action or habit for a user](https://github.com/artilectnz/documentation/wiki/Creating-a-reminder,-action-or-habit-for-a-user)
 * [Creating Content in Contentful](https://github.com/artilectnz/documentation/wiki/Creating-Content-in-Contentful)
 * [Importing Media into Contentful](https://github.com/artilectnz/documentation/wiki/Importing-Media-into-Contentful)
 * [Contentful Cheat Sheet](https://github.com/artilectnz/documentation/wiki/Contentful-'Cheat-Sheet')
