@@ -1,22 +1,22 @@
 # **Introduction**
 
-Action planning is a proven behaviour change strategy. It involves a participant and/or a coach agreeing on a plan, and then committing to actions to realise that plan. An action plan enables a provider to create a reminder, action or direct healthful behaviours to their people. 
+Action planning is a proven behaviour change strategy. It involves a participant and/or a coach agreeing on a plan, and then committing to actions to realise that plan. An action plan enables a coach to create a reminder, action or direct healthful behaviours to their people. 
 
-The Pukeko Platform supports action planning, whether setup by a coach, or by a participant. This section covers how configurers can setup action plans programmatically - i.e. allowing participants to build their own action plans, thereby:
+The Pukeko Platform supports action planning, whether setup by a coach, or by a participant. This section covers how coach's can setup action plans programmatically - i.e. allowing participants to build their own action plans, thereby:
 
 * Facilitating sustainable behaviour change 
 * Setting reminders for the actions 
 * Allowing a participant to self-monitoring their actions
 
-A configurer can shape the experience of a participant that wants to build an action plan. They do so by pre-defining fields that are required to build an action plan, while choosing which fields the participant populates to make the action plan their own. In this way an action plan can be as structured/directional or up to user discretion as desired. 
+A coach can shape the experience of a participant that wants to build an action plan. They do so by pre-defining fields that are required to build an action plan, while choosing which fields the participant populates to make the action plan their own. In this way an action plan can be as structured/directional or up to user discretion as desired. 
 
-Predefined answers can play to a provider's advantage where they are able to give a user a sense of ownership in their behaviours whilst supporting the direction of an action toward achieving the provider’s objective. This enhances the user experience and overall success of delivering care. 
+Predefined answers can play to coach's advantage where they are able to give a user a sense of ownership in their behaviours whilst supporting the direction of an action toward achieving the coach's objective. This enhances the user experience and overall success of delivering care. 
 
 All action plans are created in a template and linked to a programme of care.  
 
 ## **Creating an action plan template**
 
-Creating an action plan enable you to create a reminder, notification, or tracker for your user. Essentially an action plan acts as a fundamental behaviour change and habit building tool. 
+An action plan template allows a coach to pre-specify some of the parameters of a recurring reminder / tracker the participants setup for themselves. Essentially an action plan acts as a fundamental behaviour change and/or habit building tool. 
 
 <table>
   <tr>
