@@ -40,6 +40,9 @@ An action plan template allows a coach to pre-specify some of the parameters of 
 
 ![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20blank.png)
 
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20start%20and%20end%20button.png)
+
+
    </td>
    <td><strong>Configuration Part 1 - Formatting</strong>
 <p>
@@ -60,6 +63,8 @@ An action plan template allows a coach to pre-specify some of the parameters of 
    <td>
 
 ![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20blank.png)
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20zoom%20in%20display.png)
 
    </td>
    <td><strong>Configuration Part 2 - Display </strong>
