@@ -345,6 +345,9 @@ You can edit your action plan template at any time.
 <table>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20edit%20search.png)
+
    </td>
    <td>Click on the templates tab and search for your template by either”
 <ol>
@@ -358,12 +361,18 @@ You can edit your action plan template at any time.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20-%20edit%20template.png)
+
    </td>
    <td>Click ‘edit’ on your action plan 
    </td>
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20edit%20fields.png)
+
    </td>
    <td>Make any changes you would like e.g…
 <ol>
@@ -379,6 +388,9 @@ You can edit your action plan template at any time.
   </tr>
   <tr>
    <td>
+
+![](https://github.com/artilectnz/documentation/blob/main/Action%20plan%20-%20edit%20and%20save%20template.png)
+
    </td>
    <td>Save your template by clicking the red ‘save’ button in the top right corner. 
    </td>
