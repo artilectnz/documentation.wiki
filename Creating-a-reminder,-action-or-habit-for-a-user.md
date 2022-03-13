@@ -6,8 +6,7 @@ The Pukeko Platform supports action planning, whether setup by a coach, or by a 
 
 * Facilitating sustainable behaviour change 
 * Setting reminders for the actions 
-* Intervening when a person needs it most 
-* Supporting healthy habits 
+* Allowing a participant to self-monitoring their actions
 
 A configurer can shape the experience of a participant that wants to build an action plan. They do so by pre-defining fields that are required to build an action plan, while choosing which fields the participant populates to make the action plan their own. In this way an action plan can be as structured/directional or up to user discretion as desired. 
 
