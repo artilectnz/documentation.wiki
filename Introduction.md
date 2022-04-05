@@ -16,7 +16,7 @@ all with the purpose of building self-efficacy in those being coached.
 
 |Coach Portal | Participant App |
 |:--- | :----|
-|Allows coaches to work 1:1 with participants to setup goals, action plans, PROMs. | Allows people to manage their tasks, and monitory their activity|
+|Allows coaches to work 1:1 with participants to setup goals, action plans, PROMs. | Allows people to manage their tasks, and monitor their activity|
 |Allows coaches to monitor participant progress, and message participants| Allows people to interact with their coach(es) and receive support|
 |Allows coaches to manage a large population base, increasing productivity | Allows people to receive programs of support - to build skills and confidence|
 |Allows coaches to prescribe programs of coaching | Provides reminders, opportunities for reflection, and problem solving support to work through difficulties|
