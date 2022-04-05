@@ -9,7 +9,7 @@ Coaches
 * [Setting up coaches](https://github.com/artilectnz/documentation/wiki/Setting-up-a-new-Coach) 
 
 Content Delivery 
-* [Creating a template of content](https://github.com/artilectnz/documentation/wiki/Creating-a-template)
+* [Creating a template of content](https://github.com/artilectnz/documentation/wiki/Creating-a-template-of-content)
 * [Creating a reminder, action or habit for a user](https://github.com/artilectnz/documentation/wiki/Creating-a-reminder,-action-or-habit-for-a-user)
 * [Creating Content in Contentful](https://github.com/artilectnz/documentation/wiki/Creating-Content-in-Contentful)
 * [Importing Media into Contentful](https://github.com/artilectnz/documentation/wiki/Importing-Media-into-Contentful)
